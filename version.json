@@ -1,54 +1,48 @@
 {
   "formato": 1,
   "movil": {
-    "version": "0.9.0",
-    "codigo": 900,
+    "version": "0.9.1",
+    "codigo": 901,
     "notas": [
-      "Cada ficha abre en el idioma original del título",
-      "Filtros nuevos: Turco, Coreano y Portugués",
-      "Servidores nuevos: Comet, Meteor, MediaFusion, Peerflix y TorrentClaw"
+      "Elegir foto de perfil ahora va mucho más fluido",
+      "Las fotos cargan sin congelar la pantalla"
     ],
     "notas_en": [
-      "Each title opens in its original language",
-      "New filters: Turkish, Korean and Portuguese",
-      "New servers: Comet, Meteor, MediaFusion, Peerflix and TorrentClaw"
+      "Choosing a profile photo is much smoother",
+      "Photos load without freezing the screen"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.0/MiTV-Mobile-v0.9.0.apk",
-    "tamano": 56176917,
-    "sha256": "3cf8a943289f67d408354cfc3a113d4e99e41c53a38bf7983ed476452a4ebd6b"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.1/MiTV-Mobile-v0.9.1.apk",
+    "tamano": 56197397,
+    "sha256": "4a2c3d5d72c24779ccdc3b2b566fa8f2ee696dc75776efca6e567e35ba1d183b"
   },
   "tv": {
-    "version": "0.9.0",
-    "codigo": 900,
+    "version": "0.9.1",
+    "codigo": 901,
     "notas": [
-      "Cada ficha abre en el idioma original del título",
-      "Filtros nuevos: Turco, Coreano y Portugués",
-      "Servidores nuevos: Comet, Meteor, MediaFusion, Peerflix y TorrentClaw"
+      "Elegir foto de perfil ahora va mucho más fluido",
+      "Las fotos cargan sin congelar la pantalla"
     ],
     "notas_en": [
-      "Each title opens in its original language",
-      "New filters: Turkish, Korean and Portuguese",
-      "New servers: Comet, Meteor, MediaFusion, Peerflix and TorrentClaw"
+      "Choosing a profile photo is much smoother",
+      "Photos load without freezing the screen"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.0/MiTV-AndroidTV-v0.9.0.apk",
-    "tamano": 54898781,
-    "sha256": "be734b81148680e9be500c7787e564a54e3338567481605aba2c08de8026b206"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.1/MiTV-AndroidTV-v0.9.1.apk",
+    "tamano": 54915165,
+    "sha256": "4f134315a9989f9f697ba43c0c8026541e0213128e4fe1f030123a4442ae83ae"
   },
   "ps4": {
-    "version": "0.9.0",
-    "codigo": 900,
+    "version": "0.9.1",
+    "codigo": 901,
     "notas": [
-      "Cada ficha abre en el idioma original del título",
-      "Filtros nuevos: Turco, Coreano y Portugués",
-      "Servidores nuevos: Comet, Meteor, MediaFusion, Peerflix y TorrentClaw"
+      "Elegir foto de perfil ahora va mucho más fluido",
+      "Las fotos cargan sin congelar la pantalla"
     ],
     "notas_en": [
-      "Each title opens in its original language",
-      "New filters: Turkish, Korean and Portuguese",
-      "New servers: Comet, Meteor, MediaFusion, Peerflix and TorrentClaw"
+      "Choosing a profile photo is much smoother",
+      "Photos load without freezing the screen"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.0/MiTV-PS4-v0.9.0.pkg",
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.1/MiTV-PS4-v0.9.1.pkg",
     "tamano": 68616192,
-    "sha256": "8931243ad2492ccc5a5a7671ce2b76b9e76f2e22404344dc73a52894d3fb9923"
+    "sha256": "ecb82e12f7bce323017d3317dc9bebd89ee4c880648d708fb08bef86f56cd0ce"
   }
 }
