@@ -1,78 +1,42 @@
 {
   "formato": 1,
   "movil": {
-    "version": "0.8.7",
-    "codigo": 807,
+    "version": "0.8.8",
+    "codigo": 808,
     "notas": [
-      "Volumen de películas más alto y diálogos más claros (Normal, Alto o Máximo en Configuración)",
-      "80 fotos de perfil nuevas por categorías y pantalla «Selecciona tu foto de perfil»",
-      "Arreglo de la bienvenida: solo se elige lo que confirmas",
-      "Pestañas Novelas y Coreanas",
-      "«Porque viste…» y «Similares»",
-      "Reproductor nuevo al pausar",
-      "Al volver a la app sigue donde ibas"
+      "Las 80 fotos de perfil nuevas ahora se ven redondas, igual que las demás"
     ],
     "notas_en": [
-      "Louder movies with clearer dialogue (Normal, High or Max in Settings)",
-      "80 new profile pictures by category and a new «Choose your profile picture» screen",
-      "Welcome fix: only what you confirm is selected",
-      "New Novelas and Korean tabs",
-      "«Because you watched…» and «Similar»",
-      "New player screen when paused",
-      "Coming back to the app resumes where you were"
+      "The 80 new profile pictures now look round, like the others"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.7/MiTV-Mobile-v0.8.7.apk",
-    "tamano": 52904124,
-    "sha256": "efab0994b3979d4bb3f575cde12392104cc6cf8fa8fc9a4b69764bda56075b75"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.8/MiTV-Mobile-v0.8.8.apk",
+    "tamano": 54558908,
+    "sha256": "84efd63acb061599045497334a8cd6d6583798509f9d99250e5fa9d4300844b6"
   },
   "tv": {
-    "version": "0.8.7",
-    "codigo": 807,
+    "version": "0.8.8",
+    "codigo": 808,
     "notas": [
-      "Volumen de películas más alto y diálogos más claros (Normal, Alto o Máximo en Configuración)",
-      "80 fotos de perfil nuevas por categorías y pantalla «Selecciona tu foto de perfil»",
-      "Arreglo de la bienvenida: solo se elige lo que confirmas",
-      "Pestañas Novelas y Coreanas",
-      "«Porque viste…» y «Similares»",
-      "Reproductor nuevo al pausar",
-      "Al volver a la app sigue donde ibas"
+      "Las 80 fotos de perfil nuevas ahora se ven redondas, igual que las demás"
     ],
     "notas_en": [
-      "Louder movies with clearer dialogue (Normal, High or Max in Settings)",
-      "80 new profile pictures by category and a new «Choose your profile picture» screen",
-      "Welcome fix: only what you confirm is selected",
-      "New Novelas and Korean tabs",
-      "«Because you watched…» and «Similar»",
-      "New player screen when paused",
-      "Coming back to the app resumes where you were"
+      "The 80 new profile pictures now look round, like the others"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.7/MiTV-AndroidTV-v0.8.7.apk",
-    "tamano": 51634180,
-    "sha256": "4af72094d0245f0d9896c6ee87dbaa3263cb23964206a640f4db81e39ff8ab21"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.8/MiTV-AndroidTV-v0.8.8.apk",
+    "tamano": 53288964,
+    "sha256": "8a66ffefab53aac03e68f2e78d9a076818f48a429767ae5df32375d47e79a0ff"
   },
   "ps4": {
-    "version": "0.8.7",
-    "codigo": 807,
+    "version": "0.8.8",
+    "codigo": 808,
     "notas": [
-      "Volumen de películas más alto y diálogos más claros (Normal, Alto o Máximo en Configuración)",
-      "80 fotos de perfil nuevas por categorías y pantalla «Selecciona tu foto de perfil»",
-      "Arreglo de la bienvenida: solo se elige lo que confirmas",
-      "Pestañas Novelas y Coreanas",
-      "«Porque viste…» y «Similares»",
-      "Reproductor nuevo al pausar",
-      "Al volver a la app sigue donde ibas"
+      "Las 80 fotos de perfil nuevas ahora se ven redondas, igual que las demás"
     ],
     "notas_en": [
-      "Louder movies with clearer dialogue (Normal, High or Max in Settings)",
-      "80 new profile pictures by category and a new «Choose your profile picture» screen",
-      "Welcome fix: only what you confirm is selected",
-      "New Novelas and Korean tabs",
-      "«Because you watched…» and «Similar»",
-      "New player screen when paused",
-      "Coming back to the app resumes where you were"
+      "The 80 new profile pictures now look round, like the others"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.7/MiTV-PS4-v0.8.7.pkg",
-    "tamano": 65863680,
-    "sha256": "7eb09022121a95cab6d0d430e316d6a6802abe6c00a93fbc70619d3d5e89c215"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.8/MiTV-PS4-v0.8.8.pkg",
+    "tamano": 68222976,
+    "sha256": "4a65d884d87e0c12a8fb2aec1aba04e24f139e33e37271a4ecf2ea3c4d9457c4"
   }
 }
