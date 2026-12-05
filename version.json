@@ -1,42 +1,48 @@
 {
   "formato": 1,
   "movil": {
-    "version": "0.8.8",
-    "codigo": 808,
+    "version": "0.8.9",
+    "codigo": 809,
     "notas": [
-      "Las 80 fotos de perfil nuevas ahora se ven redondas, igual que las demás"
+      "Novelas completas de canales oficiales de YouTube en la pestaña Novelas",
+      "Se ven dentro de MiTV con audio en español, progreso y siguiente capítulo"
     ],
     "notas_en": [
-      "The 80 new profile pictures now look round, like the others"
+      "Full telenovelas from official YouTube channels in the Novelas tab",
+      "Played inside MiTV with Spanish audio, progress and next episode"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.8/MiTV-Mobile-v0.8.8.apk",
-    "tamano": 54558908,
-    "sha256": "84efd63acb061599045497334a8cd6d6583798509f9d99250e5fa9d4300844b6"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.9/MiTV-Mobile-v0.8.9.apk",
+    "tamano": 56123669,
+    "sha256": "210bd7c9a489ebf196a421bc7936f3296be86b20f241407b99f4e2b6ed5b252c"
   },
   "tv": {
-    "version": "0.8.8",
-    "codigo": 808,
+    "version": "0.8.9",
+    "codigo": 809,
     "notas": [
-      "Las 80 fotos de perfil nuevas ahora se ven redondas, igual que las demás"
+      "Novelas completas de canales oficiales de YouTube en la pestaña Novelas",
+      "Se ven dentro de MiTV con audio en español, progreso y siguiente capítulo"
     ],
     "notas_en": [
-      "The 80 new profile pictures now look round, like the others"
+      "Full telenovelas from official YouTube channels in the Novelas tab",
+      "Played inside MiTV with Spanish audio, progress and next episode"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.8/MiTV-AndroidTV-v0.8.8.apk",
-    "tamano": 53288964,
-    "sha256": "8a66ffefab53aac03e68f2e78d9a076818f48a429767ae5df32375d47e79a0ff"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.9/MiTV-AndroidTV-v0.8.9.apk",
+    "tamano": 54845533,
+    "sha256": "ef8634822801c56ff6b675b33de736be1ed5aaa1afaa99d441ce603b62421b81"
   },
   "ps4": {
-    "version": "0.8.8",
-    "codigo": 808,
+    "version": "0.8.9",
+    "codigo": 809,
     "notas": [
-      "Las 80 fotos de perfil nuevas ahora se ven redondas, igual que las demás"
+      "Novelas completas de canales oficiales de YouTube en la pestaña Novelas",
+      "Se ven dentro de MiTV con audio en español, progreso y siguiente capítulo"
     ],
     "notas_en": [
-      "The 80 new profile pictures now look round, like the others"
+      "Full telenovelas from official YouTube channels in the Novelas tab",
+      "Played inside MiTV with Spanish audio, progress and next episode"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.8/MiTV-PS4-v0.8.8.pkg",
-    "tamano": 68222976,
-    "sha256": "4a65d884d87e0c12a8fb2aec1aba04e24f139e33e37271a4ecf2ea3c4d9457c4"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.9/MiTV-PS4-v0.8.9.pkg",
+    "tamano": 68550656,
+    "sha256": "555f6fece7075733da6a8839fd702abce3a4f5121f571c052e3a0d545d150a73"
   }
 }
