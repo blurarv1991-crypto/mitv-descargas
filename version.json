@@ -1,48 +1,54 @@
 {
   "formato": 1,
   "movil": {
-    "version": "0.8.9",
-    "codigo": 809,
+    "version": "0.9.0",
+    "codigo": 900,
     "notas": [
-      "Novelas completas de canales oficiales de YouTube en la pestaña Novelas",
-      "Se ven dentro de MiTV con audio en español, progreso y siguiente capítulo"
+      "Cada ficha abre en el idioma original del título",
+      "Filtros nuevos: Turco, Coreano y Portugués",
+      "Servidores nuevos: Comet, Meteor, MediaFusion, Peerflix y TorrentClaw"
     ],
     "notas_en": [
-      "Full telenovelas from official YouTube channels in the Novelas tab",
-      "Played inside MiTV with Spanish audio, progress and next episode"
+      "Each title opens in its original language",
+      "New filters: Turkish, Korean and Portuguese",
+      "New servers: Comet, Meteor, MediaFusion, Peerflix and TorrentClaw"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.9/MiTV-Mobile-v0.8.9.apk",
-    "tamano": 56123669,
-    "sha256": "210bd7c9a489ebf196a421bc7936f3296be86b20f241407b99f4e2b6ed5b252c"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.0/MiTV-Mobile-v0.9.0.apk",
+    "tamano": 56176917,
+    "sha256": "3cf8a943289f67d408354cfc3a113d4e99e41c53a38bf7983ed476452a4ebd6b"
   },
   "tv": {
-    "version": "0.8.9",
-    "codigo": 809,
+    "version": "0.9.0",
+    "codigo": 900,
     "notas": [
-      "Novelas completas de canales oficiales de YouTube en la pestaña Novelas",
-      "Se ven dentro de MiTV con audio en español, progreso y siguiente capítulo"
+      "Cada ficha abre en el idioma original del título",
+      "Filtros nuevos: Turco, Coreano y Portugués",
+      "Servidores nuevos: Comet, Meteor, MediaFusion, Peerflix y TorrentClaw"
     ],
     "notas_en": [
-      "Full telenovelas from official YouTube channels in the Novelas tab",
-      "Played inside MiTV with Spanish audio, progress and next episode"
+      "Each title opens in its original language",
+      "New filters: Turkish, Korean and Portuguese",
+      "New servers: Comet, Meteor, MediaFusion, Peerflix and TorrentClaw"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.9/MiTV-AndroidTV-v0.8.9.apk",
-    "tamano": 54845533,
-    "sha256": "ef8634822801c56ff6b675b33de736be1ed5aaa1afaa99d441ce603b62421b81"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.0/MiTV-AndroidTV-v0.9.0.apk",
+    "tamano": 54898781,
+    "sha256": "be734b81148680e9be500c7787e564a54e3338567481605aba2c08de8026b206"
   },
   "ps4": {
-    "version": "0.8.9",
-    "codigo": 809,
+    "version": "0.9.0",
+    "codigo": 900,
     "notas": [
-      "Novelas completas de canales oficiales de YouTube en la pestaña Novelas",
-      "Se ven dentro de MiTV con audio en español, progreso y siguiente capítulo"
+      "Cada ficha abre en el idioma original del título",
+      "Filtros nuevos: Turco, Coreano y Portugués",
+      "Servidores nuevos: Comet, Meteor, MediaFusion, Peerflix y TorrentClaw"
     ],
     "notas_en": [
-      "Full telenovelas from official YouTube channels in the Novelas tab",
-      "Played inside MiTV with Spanish audio, progress and next episode"
+      "Each title opens in its original language",
+      "New filters: Turkish, Korean and Portuguese",
+      "New servers: Comet, Meteor, MediaFusion, Peerflix and TorrentClaw"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.9/MiTV-PS4-v0.8.9.pkg",
-    "tamano": 68550656,
-    "sha256": "555f6fece7075733da6a8839fd702abce3a4f5121f571c052e3a0d545d150a73"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.0/MiTV-PS4-v0.9.0.pkg",
+    "tamano": 68616192,
+    "sha256": "8931243ad2492ccc5a5a7671ce2b76b9e76f2e22404344dc73a52894d3fb9923"
   }
 }
