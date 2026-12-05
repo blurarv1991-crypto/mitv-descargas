@@ -1,60 +1,78 @@
 {
   "formato": 1,
   "movil": {
-    "version": "0.8.6",
-    "codigo": 806,
+    "version": "0.8.7",
+    "codigo": 807,
     "notas": [
-      "Precarga para empezar más rápido: Inicio sale al instante.",
-      "Las opciones para ver y la Recomendada se preparan mientras navegas.",
-      "Seguir viendo y el siguiente episodio quedan listos al abrir.",
-      "Nueva opción en Configuración: «Precargar para empezar más rápido»."
+      "Volumen de películas más alto y diálogos más claros (Normal, Alto o Máximo en Configuración)",
+      "80 fotos de perfil nuevas por categorías y pantalla «Selecciona tu foto de perfil»",
+      "Arreglo de la bienvenida: solo se elige lo que confirmas",
+      "Pestañas Novelas y Coreanas",
+      "«Porque viste…» y «Similares»",
+      "Reproductor nuevo al pausar",
+      "Al volver a la app sigue donde ibas"
     ],
     "notas_en": [
-      "Preload to start faster: Home appears instantly.",
-      "Watch options and the Recommended one are prepared while you browse.",
-      "Continue watching and the next episode are ready when you open the app.",
-      "New option in Settings: «Preload to start faster»."
+      "Louder movies with clearer dialogue (Normal, High or Max in Settings)",
+      "80 new profile pictures by category and a new «Choose your profile picture» screen",
+      "Welcome fix: only what you confirm is selected",
+      "New Novelas and Korean tabs",
+      "«Because you watched…» and «Similar»",
+      "New player screen when paused",
+      "Coming back to the app resumes where you were"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.6/MiTV-Mobile-v0.8.6.apk",
-    "tamano": 46044250,
-    "sha256": "7f1eabaa1ebb423d0646cad8bc35f2a427f15106b971d682aeb568d876931f16"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.7/MiTV-Mobile-v0.8.7.apk",
+    "tamano": 52904124,
+    "sha256": "efab0994b3979d4bb3f575cde12392104cc6cf8fa8fc9a4b69764bda56075b75"
   },
   "tv": {
-    "version": "0.8.6",
-    "codigo": 806,
+    "version": "0.8.7",
+    "codigo": 807,
     "notas": [
-      "Precarga para empezar más rápido: Inicio sale al instante.",
-      "Las opciones para ver y la Recomendada se preparan mientras navegas.",
-      "Seguir viendo y el siguiente episodio quedan listos al abrir.",
-      "Nueva opción en Configuración: «Precargar para empezar más rápido»."
+      "Volumen de películas más alto y diálogos más claros (Normal, Alto o Máximo en Configuración)",
+      "80 fotos de perfil nuevas por categorías y pantalla «Selecciona tu foto de perfil»",
+      "Arreglo de la bienvenida: solo se elige lo que confirmas",
+      "Pestañas Novelas y Coreanas",
+      "«Porque viste…» y «Similares»",
+      "Reproductor nuevo al pausar",
+      "Al volver a la app sigue donde ibas"
     ],
     "notas_en": [
-      "Preload to start faster: Home appears instantly.",
-      "Watch options and the Recommended one are prepared while you browse.",
-      "Continue watching and the next episode are ready when you open the app.",
-      "New option in Settings: «Preload to start faster»."
+      "Louder movies with clearer dialogue (Normal, High or Max in Settings)",
+      "80 new profile pictures by category and a new «Choose your profile picture» screen",
+      "Welcome fix: only what you confirm is selected",
+      "New Novelas and Korean tabs",
+      "«Because you watched…» and «Similar»",
+      "New player screen when paused",
+      "Coming back to the app resumes where you were"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.6/MiTV-AndroidTV-v0.8.6.apk",
-    "tamano": 44782498,
-    "sha256": "394865992f4db76da517515ac1061a6daf7c200322334fd22d06df600ae342da"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.7/MiTV-AndroidTV-v0.8.7.apk",
+    "tamano": 51634180,
+    "sha256": "4af72094d0245f0d9896c6ee87dbaa3263cb23964206a640f4db81e39ff8ab21"
   },
   "ps4": {
-    "version": "0.8.6",
-    "codigo": 806,
+    "version": "0.8.7",
+    "codigo": 807,
     "notas": [
-      "Precarga para empezar más rápido: Inicio sale al instante.",
-      "Las opciones para ver y la Recomendada se preparan mientras navegas.",
-      "Seguir viendo y el siguiente episodio quedan listos al abrir.",
-      "Nueva opción en Configuración: «Precargar para empezar más rápido»."
+      "Volumen de películas más alto y diálogos más claros (Normal, Alto o Máximo en Configuración)",
+      "80 fotos de perfil nuevas por categorías y pantalla «Selecciona tu foto de perfil»",
+      "Arreglo de la bienvenida: solo se elige lo que confirmas",
+      "Pestañas Novelas y Coreanas",
+      "«Porque viste…» y «Similares»",
+      "Reproductor nuevo al pausar",
+      "Al volver a la app sigue donde ibas"
     ],
     "notas_en": [
-      "Preload to start faster: Home appears instantly.",
-      "Watch options and the Recommended one are prepared while you browse.",
-      "Continue watching and the next episode are ready when you open the app.",
-      "New option in Settings: «Preload to start faster»."
+      "Louder movies with clearer dialogue (Normal, High or Max in Settings)",
+      "80 new profile pictures by category and a new «Choose your profile picture» screen",
+      "Welcome fix: only what you confirm is selected",
+      "New Novelas and Korean tabs",
+      "«Because you watched…» and «Similar»",
+      "New player screen when paused",
+      "Coming back to the app resumes where you were"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.6/MiTV-PS4-v0.8.6.pkg",
-    "tamano": 53542912,
-    "sha256": "a7f8ead3598eea9fb430c033d3e475ed3edfe0e53f313c3f8ce1130dcfcdba6a"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.8.7/MiTV-PS4-v0.8.7.pkg",
+    "tamano": 65863680,
+    "sha256": "7eb09022121a95cab6d0d430e316d6a6802abe6c00a93fbc70619d3d5e89c215"
   }
 }
