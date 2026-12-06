@@ -1,54 +1,54 @@
 {
   "formato": 1,
   "movil": {
-    "version": "0.9.4",
-    "codigo": 904,
+    "version": "0.9.6",
+    "codigo": 906,
     "notas": [
-      "Top 10 en Colombia y en el mundo",
-      "Top 10 de anime en los perfiles de anime",
-      "Solo salen títulos que tienen enlace"
+      "Banner de Inicio con título en español, año y sinopsis",
+      "Imágenes sin recortes y carátulas del Top 10 arregladas",
+      "Filas que no cargaban arregladas; la PS4 ya no se cierra"
     ],
     "notas_en": [
-      "Top 10 in Colombia and worldwide",
-      "Anime Top 10 on anime profiles",
-      "Only titles with a link are shown"
+      "Home banner with Spanish title, year and synopsis",
+      "Uncropped images and fixed Top 10 covers",
+      "Rows that didn't load are fixed; PS4 no longer closes"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.4/MiTV-Mobile-v0.9.4.apk",
-    "tamano": 56635756,
-    "sha256": "f0f73d0d4134ba67f0468238486697e1ccaa02e002a5cd2592a1fb66f53624b8"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.6/MiTV-Mobile-v0.9.6.apk",
+    "tamano": 56734060,
+    "sha256": "8f9d1c21eef7718d0ce5d411c1fef5f4417ab66982a980d7c3eb8a963c52174f"
   },
   "tv": {
-    "version": "0.9.4",
-    "codigo": 904,
+    "version": "0.9.6",
+    "codigo": 906,
     "notas": [
-      "Top 10 en Colombia y en el mundo",
-      "Top 10 de anime en los perfiles de anime",
-      "Solo salen títulos que tienen enlace"
+      "Banner de Inicio con título en español, año y sinopsis",
+      "Imágenes sin recortes y carátulas del Top 10 arregladas",
+      "Filas que no cargaban arregladas; la PS4 ya no se cierra"
     ],
     "notas_en": [
-      "Top 10 in Colombia and worldwide",
-      "Anime Top 10 on anime profiles",
-      "Only titles with a link are shown"
+      "Home banner with Spanish title, year and synopsis",
+      "Uncropped images and fixed Top 10 covers",
+      "Rows that didn't load are fixed; PS4 no longer closes"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.4/MiTV-AndroidTV-v0.9.4.apk",
-    "tamano": 55283892,
-    "sha256": "4137cc313f80659378722b8bd3606e610e28dcf8cb2d45d373d840b82025977a"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.6/MiTV-AndroidTV-v0.9.6.apk",
+    "tamano": 55390388,
+    "sha256": "d3d7a43ed28e3624e56198e61d01c1e10bd2147574f6d00ef501a15a58e5e98a"
   },
   "ps4": {
-    "version": "0.9.4",
-    "codigo": 904,
+    "version": "0.9.6",
+    "codigo": 906,
     "notas": [
-      "Top 10 en Colombia y en el mundo",
-      "Top 10 de anime en los perfiles de anime",
-      "Solo salen títulos que tienen enlace"
+      "Banner de Inicio con título en español, año y sinopsis",
+      "Imágenes sin recortes y carátulas del Top 10 arregladas",
+      "Filas que no cargaban arregladas; la PS4 ya no se cierra"
     ],
     "notas_en": [
-      "Top 10 in Colombia and worldwide",
-      "Anime Top 10 on anime profiles",
-      "Only titles with a link are shown"
+      "Home banner with Spanish title, year and synopsis",
+      "Uncropped images and fixed Top 10 covers",
+      "Rows that didn't load are fixed; PS4 no longer closes"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.4/MiTV-PS4-v0.9.4.pkg",
-    "tamano": 68943872,
-    "sha256": "8b9c7f0b4fbdbf1385c0bedab253902633aeeb4f41153ab202025c75acf43274"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.6/MiTV-PS4-v0.9.6.pkg",
+    "tamano": 69074944,
+    "sha256": "ee2c3cab720578d11ab86c1f7cb16d3eb23569b49e299e7536c2f0c4185ec983"
   }
 }
