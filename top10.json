@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "generado": "2026-12-06T06:30:53Z",
+ "generado": "2026-12-06T16:50:00Z",
  "listas": [
   {
    "id": "co_movie",
@@ -13,83 +13,158 @@
      "puesto": 1,
      "id": "tt44112113",
      "tipo": "movie",
-     "nombre": "Pacifico",
+     "nombre": "Pacífico",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Pacífico"
+     "generos": [
+      "Aventura",
+      "Drama"
+     ],
+     "netflix": "Pacífico",
+     "nombre_original": "Pacifico",
+     "sinopsis": "Pacífico sigue a un grupo de buceadores que viajan a la isla Malpelo para embarcarse en la aventura de su vida. Durante su última inmersión, desaparecen en el Océano Pacífico cuando una poderosa corriente los separa y los lleva en diferentes direcciones. Sin barco, sin sentido de la orientación y a cientos de millas de tierra firme, cada uno debe enfrentarse a un océano implacable. Mientras tanto, quienes los buscan solo pueden intentar adivinar dónde podrían estar.",
+     "fondo": "https://image.tmdb.org/t/p/original/kmOnUIzPnSkuCBqrx8thG6dXCiW.jpg",
+     "nota": "5.7",
+     "poster": "https://image.tmdb.org/t/p/w500/2cyYr8nWZ4CaWhpDttOm82ghr9M.jpg"
     },
     {
      "puesto": 2,
      "id": "tt14413964",
      "tipo": "movie",
-     "nombre": "Steps",
+     "nombre": "Hermanastras",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Steps"
+     "generos": [
+      "Animación",
+      "Familia",
+      "Comedia",
+      "Aventura",
+      "Fantasía"
+     ],
+     "netflix": "Steps",
+     "nombre_original": "Steps",
+     "sinopsis": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz.",
+     "fondo": "https://image.tmdb.org/t/p/original/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+     "nota": "7.2",
+     "poster": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg"
     },
     {
      "puesto": 3,
      "id": "tt37267166",
      "tipo": "movie",
-     "nombre": "The Hunchback, Soul of Paris",
+     "nombre": "Quasimodo, el alma de París",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Hunchback, Soul of Paris"
+     "generos": [
+      "Drama"
+     ],
+     "netflix": "The Hunchback, Soul of Paris",
+     "nombre_original": "The Hunchback, Soul of Paris",
+     "sinopsis": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
+     "fondo": "https://image.tmdb.org/t/p/original/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+     "nota": "6.7",
+     "poster": "https://image.tmdb.org/t/p/w500/bde3VFwOQuidv0RnXoOwFFYVOyS.jpg"
     },
     {
      "puesto": 4,
      "id": "tt6611324",
      "tipo": "movie",
-     "nombre": "Guarding Stars",
+     "nombre": "Cómo proteger a una estrella",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Guarding Stars"
+     "generos": [
+      "Romance",
+      "Comedia"
+     ],
+     "netflix": "Guarding Stars",
+     "nombre_original": "Guarding Stars",
+     "sinopsis": "En esta comedia romántica llena de acción, una guardaespaldas (Leighton Meester) se enamora del famoso actor (Jared Padalecki) al que debe proteger durante Navidad.",
+     "fondo": "https://image.tmdb.org/t/p/original/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+     "nota": "6.7",
+     "poster": "https://image.tmdb.org/t/p/w500/wQUXEPumBrVJR3Fe9h0xnwcnyFp.jpg"
     },
     {
      "puesto": 5,
      "id": "tt7510222",
      "tipo": "movie",
-     "nombre": "Despicable Me 4",
+     "nombre": "Mi villano favorito 4",
      "anio": "2024",
-     "generos": [],
-     "netflix": "Despicable Me 4"
+     "generos": [
+      "Animación",
+      "Comedia",
+      "Acción",
+      "Ciencia ficción",
+      "Familia"
+     ],
+     "netflix": "Despicable Me 4",
+     "nombre_original": "Despicable Me 4",
+     "sinopsis": "Gru, Lucy y las niñas -Margo, Edith y Agnes- dan la bienvenida a un nuevo miembro en la familia: Gru Junior, que parece llegar con el propósito de ser un suplicio para su padre. Gru tendrá que enfrentarse en esta ocasión a su nueva némesis Maxime Le Mal y su sofisticada y malévola novia Valentina, lo que obligará a la familia a tener que darse a la fuga.",
+     "fondo": "https://image.tmdb.org/t/p/original/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
+     "nota": "6.2",
+     "poster": "https://image.tmdb.org/t/p/w500/iE9Pi1hkiLUm88uF7o9L9Yzl4lW.jpg"
     },
     {
      "puesto": 7,
      "id": "tt4996328",
      "tipo": "movie",
-     "nombre": "Ordinary Angels",
+     "nombre": "Ángeles inesperados",
      "anio": "2024",
-     "generos": [],
-     "netflix": "Ordinary Angels"
+     "generos": [
+      "Drama"
+     ],
+     "netflix": "Ordinary Angels",
+     "nombre_original": "Ordinary Angels",
+     "sinopsis": "Inspirada en la historia real de una peluquera que, sin ayuda de nadie, intentó reunir a toda una comunidad para ayudar a un padre viudo a intentar salvar la vida de su pequeña hija gravemente enferma.",
+     "fondo": "https://image.tmdb.org/t/p/original/rBo0yYQTruIYEuXdyCAyVVlNb2H.jpg",
+     "nota": "7.4",
+     "poster": "https://image.tmdb.org/t/p/w500/x1jkzJGnerhMrweZsoCVgefPQ0L.jpg"
     },
     {
      "puesto": 8,
      "id": "tt36413910",
      "tipo": "movie",
-     "nombre": "The Mosquito Bowl",
+     "nombre": "The Mosquito Bowl: Un partido en plena guerra",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Mosquito Bowl"
+     "generos": [
+      "Bélica",
+      "Drama"
+     ],
+     "netflix": "The Mosquito Bowl",
+     "nombre_original": "The Mosquito Bowl",
+     "sinopsis": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
+     "fondo": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+     "nota": "7.5",
+     "poster": "https://image.tmdb.org/t/p/w500/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg"
     },
     {
      "puesto": 9,
-     "id": "tt50173433",
+     "id": "tt14088510",
      "tipo": "movie",
-     "nombre": "Tarot",
-     "anio": "2026",
-     "generos": [],
-     "netflix": "Tarot"
+     "nombre": "Tarot de la muerte",
+     "anio": "2024",
+     "generos": [
+      "Terror"
+     ],
+     "netflix": "Tarot",
+     "sinopsis": "Cuando un grupo de amigos viola imprudentemente la regla sagrada de las lecturas de Tarot -nunca usar la baraja de otra persona-, desatan sin saberlo un mal innombrable atrapado en las cartas malditas. Uno a uno, se enfrentan cara a cara con el destino y terminan en una carrera contra la muerte para escapar del futuro predicho en sus lecturas.",
+     "poster": "https://image.tmdb.org/t/p/w500/cRNMX3xXDjAxxcdrPqxsbSa9im9.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/s6ilACCbOYhIrAuWTIDW84bC90Z.jpg",
+     "nota": "4.8"
     },
     {
      "puesto": 22,
      "id": "tt39370926",
      "tipo": "movie",
-     "nombre": "Never Surrender",
+     "nombre": "No nos rendimos",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+     ],
      "netflix": "Never Surrender",
-     "reserva": "2026-11-22"
+     "reserva": "2026-11-22",
+     "nombre_original": "Never Surrender",
+     "sinopsis": "Cuando una peligrosa banda asalta su remota casa, un veterano atormentado por la culpa debe unir fuerzas con sus nietos, a quienes apenas conoce, para poder sobrevivir.",
+     "fondo": "https://image.tmdb.org/t/p/original/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
+     "nota": "6.9",
+     "poster": "https://image.tmdb.org/t/p/w500/9wypfSz5OyWnew6mt5hviGw6WhM.jpg"
     },
     {
      "puesto": 23,
@@ -97,39 +172,73 @@
      "tipo": "movie",
      "nombre": "Heartland",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Suspense",
+      "Misterio"
+     ],
      "netflix": "Heartland",
-     "reserva": "2026-11-22"
+     "reserva": "2026-11-22",
+     "sinopsis": "La antigua estrella del country Misty Jones sale de su retiro de 20 años para investigar la desaparición de su sobrina, Charlie Heart, una prometedora cantante, y acaba enfrentándose tanto a su propio pasado como al lado más turbio de Nashville. Su búsqueda la lleva a descubrir una ciudad donde nadie, ni siquiera ella, es quien parece ser.",
+     "fondo": "https://image.tmdb.org/t/p/original/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
+     "nota": "6.2",
+     "poster": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg"
     },
     {
      "puesto": 26,
      "id": "tt39313557",
      "tipo": "movie",
-     "nombre": "The Christmas Switch",
+     "nombre": "El intercambio navideño",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Romance",
+      "Comedia"
+     ],
      "netflix": "The Christmas Switch",
-     "reserva": "2026-11-22"
+     "reserva": "2026-11-22",
+     "nombre_original": "The Christmas Switch",
+     "sinopsis": "En Navidad, una joven citadina vuelve a su pueblo a encargarse de la tienda familiar para que su hermana trabaje en Estocolmo…, y a ambas les atrae la idea de empezar de cero.",
+     "fondo": "https://image.tmdb.org/t/p/original/tiwSeVdbQSEb1FgjQbZvIGrYvLo.jpg",
+     "nota": "6.5",
+     "poster": "https://image.tmdb.org/t/p/w500/l6xV0nnhK2KgoZzFh4gPopBsVcY.jpg"
     },
     {
      "puesto": 27,
      "id": "tt21255308",
      "tipo": "movie",
-     "nombre": "A Royal in Paradise",
+     "nombre": "Un paraíso real",
      "anio": "2023",
-     "generos": [],
+     "generos": [
+      "Película de TV",
+      "Romance",
+      "Comedia"
+     ],
      "netflix": "A Royal in Paradise",
-     "reserva": "2026-11-22"
+     "reserva": "2026-11-22",
+     "nombre_original": "A Royal in Paradise",
+     "sinopsis": "Una novelista romántica en crisis creativa. Un príncipe que oculta su identidad. Se enamoran en una isla tropical durante las vacaciones, pero ¿podrá su historia llegar a buen fin?",
+     "fondo": "https://image.tmdb.org/t/p/original/zCHUKhWhSLuU5g4SQzXpn0UzAsp.jpg",
+     "nota": "6.4",
+     "poster": "https://image.tmdb.org/t/p/w500/xO9hRWjxEGVzwC14QwD28SlYQOM.jpg"
     },
     {
      "puesto": 29,
      "id": "tt34956443",
      "tipo": "movie",
-     "nombre": "Ne Zha 2",
+     "nombre": "Ne Zha 2: El Renacer del Alma",
      "anio": "2025",
-     "generos": [],
+     "generos": [
+      "Animación",
+      "Acción",
+      "Fantasía",
+      "Aventura"
+     ],
      "netflix": "Ne Zha 2",
-     "reserva": "2026-11-22"
+     "reserva": "2026-11-22",
+     "nombre_original": "Ne Zha 2",
+     "sinopsis": "Después de la catástrofe, aunque las almas de Nezha y Aobing fueron salvadas, sus cuerpos pronto serían destrozados. Taiyi Zhenren planeaba usar el loto de siete colores para reconstruir sus cuerpos.",
+     "fondo": "https://image.tmdb.org/t/p/original/gd9kxeEEONj5SECs4GA8Ddn3czI.jpg",
+     "nota": "7.9",
+     "poster": "https://image.tmdb.org/t/p/w500/rSBlnopTGL6aGpD2gTG1Bfqb2Om.jpg"
     },
     {
      "puesto": 30,
@@ -137,9 +246,15 @@
      "tipo": "movie",
      "nombre": "The One",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Familia",
+      "Drama"
+     ],
      "netflix": "The One",
-     "reserva": "2026-11-15"
+     "reserva": "2026-11-15",
+     "nota": "9.1",
+     "sinopsis": "Hawk, a Native American ex-foster youth, who visits Enid, Oklahoma for the tallest Christmas tree lighting. He bonds with locals and runaway teen Alexis while dealing with PTSD, anxiety, and self-discovery concerning his faith.",
+     "poster": "https://image.tmdb.org/t/p/w500/e0SXDQnGwmQjSxTr2nViPsEfQJC.jpg"
     },
     {
      "puesto": 32,
@@ -147,109 +262,202 @@
      "tipo": "movie",
      "nombre": "Scream 7",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Terror",
+      "Misterio",
+      "Crimen"
+     ],
      "netflix": "Scream 7",
-     "reserva": "2026-11-15"
+     "reserva": "2026-11-15",
+     "sinopsis": "La tranquila y rehecha vida Sidney Prescott se cae a pedazos cuando Ghostface llega al pueblo. Sin embargo, sus peores temores se hacen realidad cuando su hija Tatum se convierte en la próxima víctima.",
+     "fondo": "https://image.tmdb.org/t/p/original/3eUyLEF5M0ky3h6KJsWiWzaakB8.jpg",
+     "nota": "5.5",
+     "poster": "https://image.tmdb.org/t/p/w500/iUdLnidOSYJMals9AmOgCa0Qz6K.jpg"
     },
     {
      "puesto": 34,
      "id": "tt38515310",
      "tipo": "movie",
-     "nombre": "A Dog's Perfect Christmas",
+     "nombre": "La razón de estar contigo: Una Navidad perfecta",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Comedia",
+      "Drama"
+     ],
      "netflix": "A Dog's Perfect Christmas",
-     "reserva": "2026-11-15"
+     "reserva": "2026-11-15",
+     "nombre_original": "A Dog's Perfect Christmas",
+     "sinopsis": "Cuando una emergencia médica sacude a la familia Goss, su sabio perro Winstead decide hacer todo lo posible para mantener a sus humanos unidos antes de la Nochebuena.",
+     "fondo": "https://image.tmdb.org/t/p/original/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
+     "nota": "7.0",
+     "poster": "https://image.tmdb.org/t/p/w500/eixA3LDfxqMKpz2L8uIM1kTIJ8g.jpg"
     },
     {
      "puesto": 36,
      "id": "tt39453578",
      "tipo": "movie",
-     "nombre": "The Good Lawyer",
+     "nombre": "Un buen abogado",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Suspense",
+      "Drama"
+     ],
      "netflix": "The Good Lawyer",
-     "reserva": "2026-11-15"
+     "reserva": "2026-11-15",
+     "nombre_original": "The Good Lawyer",
+     "sinopsis": "Luego de terminar en rehabilitación por una sobredosis, un abogado tiene una semana para salvar su carrera y prepararse para su propio juicio con la ayuda de una tenaz pasante.",
+     "fondo": "https://image.tmdb.org/t/p/original/fzlch1j1aVGJKI0GB6IdgbG5gpJ.jpg",
+     "nota": "6.6",
+     "poster": "https://image.tmdb.org/t/p/w500/tVJITyPQXww6DypTDlpILM0Ppzi.jpg"
     },
     {
      "puesto": 37,
      "id": "tt6467266",
      "tipo": "movie",
-     "nombre": "Sing 2",
+     "nombre": "Sing 2: ¡Ven y Canta de Nuevo!",
      "anio": "2021",
-     "generos": [],
+     "generos": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Música"
+     ],
      "netflix": "Sing 2",
-     "reserva": "2026-11-15"
+     "reserva": "2026-11-15",
+     "nombre_original": "Sing 2",
+     "sinopsis": "Buster Moon y su elenco de animales artistas se preparan para lanzar un deslumbrante espectáculo escénico en la capital mundial del entretenimiento. Solo hay un problema: debe convencer a la estrella de rock más solitaria del mundo de unirse a ellos.",
+     "fondo": "https://image.tmdb.org/t/p/original/ztiFxuG0gC6wQ8y7JZFYbCQyN4Y.jpg",
+     "nota": "7.3",
+     "poster": "https://image.tmdb.org/t/p/w500/1f7Ah1ZjkaChoo5NkSJRsRKxwVs.jpg"
     },
     {
      "puesto": 38,
      "id": "tt37458193",
      "tipo": "movie",
-     "nombre": "My Best Friend",
+     "nombre": "Mi mejor amiga",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Comedia"
+     ],
      "netflix": "My Best Friend",
-     "reserva": "2026-11-15"
+     "reserva": "2026-11-15",
+     "nombre_original": "My Best Friend",
+     "sinopsis": "Ante la menopausia y la ansiedad por tener los nidos vacíos, las amigas Julia y Clara deciden viajar juntas para visitar a sus hijas que están en un programa de intercambio en el extranjero.",
+     "fondo": "https://image.tmdb.org/t/p/original/q5IF3IHgKC4cQqQCp0VjllNkJp6.jpg",
+     "nota": "7.0",
+     "poster": "https://image.tmdb.org/t/p/w500/g1LPwe6w1jWKiP45XILfzpkr5iZ.jpg"
     },
     {
      "puesto": 39,
-     "id": "tt11404286",
+     "id": "tt0170016",
      "tipo": "movie",
-     "nombre": "How the Grinch Stole Christmas",
-     "anio": "2019",
-     "generos": [],
+     "nombre": "El Grinch",
+     "anio": "2000",
+     "generos": [
+      "Familia",
+      "Comedia",
+      "Fantasía"
+     ],
      "netflix": "How the Grinch Stole Christmas",
-     "reserva": "2026-11-15"
+     "reserva": "2026-11-15",
+     "sinopsis": "Dentro de un copo de nieve existe la tierra mágica de Villa Quien. En Villa Quien, viven los Quienes, que aman la Navidad, pero justo fuera de su querida villa quien vive el Grinch. El Grinch es una criatura desagradable que odia la Navidad, y trama  robarla de los Quien, a quienes igualmente aborrece. Sin embargo, una niña pequeña, Cindy Lou Quien, decide intentar hacer amistad con el Grinch.",
+     "poster": "https://image.tmdb.org/t/p/w500/yCZ3xAPM5009ltBUUwPtCeWKQWy.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+     "nota": "6.4"
     },
     {
      "puesto": 40,
      "id": "tt38793125",
      "tipo": "movie",
-     "nombre": "Collision Course",
+     "nombre": "Colisión",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Suspense",
+      "Drama",
+      "Crimen"
+     ],
      "netflix": "Collision Course",
-     "reserva": "2026-11-08"
+     "reserva": "2026-11-08",
+     "nombre_original": "Collision Course",
+     "sinopsis": "En plena crisis económica, un grupo de atracadores asalta un banco de Madrid y desencadena una serie de acontecimientos imprevisibles. Lo que al principio parece un robo más se convierte en un juego de engaños, miedo y supervivencia, donde cada decisión cuenta, cada gesto esconde algo y todos buscan evitar algo más que ir la cárcel.",
+     "fondo": "https://image.tmdb.org/t/p/original/uI3kWI7kGW5E0F8WduewgQYPt34.jpg",
+     "nota": "6.2",
+     "poster": "https://image.tmdb.org/t/p/w500/wnoCQo9N5m3ay00KRx20d4axRPJ.jpg"
     },
     {
      "puesto": 41,
      "id": "tt9619824",
      "tipo": "movie",
-     "nombre": "Final Destination: Bloodlines",
+     "nombre": "Destino final lazos de sangre",
      "anio": "2025",
-     "generos": [],
+     "generos": [
+      "Terror",
+      "Misterio"
+     ],
      "netflix": "Final Destination: Bloodlines",
-     "reserva": "2026-11-08"
+     "reserva": "2026-11-08",
+     "nombre_original": "Final Destination: Bloodlines",
+     "sinopsis": "Atragantada por una violenta pesadilla recurrente, la estudiante universitaria Stefanie regresa a casa para encontrar a la única persona que podría romper el ciclo y salvar a su familia de la horrible muerte que inevitablemente les espera a todos.",
+     "fondo": "https://image.tmdb.org/t/p/original/uIpJPDNFoeX0TVml9smPrs9KUVx.jpg",
+     "nota": "6.7",
+     "poster": "https://image.tmdb.org/t/p/w500/frNkbclQpexf3aUzZrnixF3t5Hw.jpg"
     },
     {
      "puesto": 43,
      "id": "tt34910018",
      "tipo": "movie",
-     "nombre": "Sniper: The Last Stand",
+     "nombre": "Sniper: La Ultima Resistencia",
      "anio": "2025",
-     "generos": [],
+     "generos": [
+      "Acción",
+      "Suspense"
+     ],
      "netflix": "Sniper: The Last Stand",
-     "reserva": "2026-11-08"
+     "reserva": "2026-11-08",
+     "nombre_original": "Sniper: The Last Stand",
+     "sinopsis": "Un francotirador veterano y su equipo de élite viajan a Costa Verde para detener a un traficante de armas. Mientras entrena a un novato, debe adaptarse a liderar la misión mientras los riesg... Leer todo. Mientras entrena a un novato, debe adaptarse a liderar la misión mientras los riesgos aumentan.",
+     "fondo": "https://image.tmdb.org/t/p/original/ybSA7fUbYHw8VeRiSJ7tgKJnYWZ.jpg",
+     "nota": "4.8",
+     "poster": "https://image.tmdb.org/t/p/w500/iEscED4NZCHsbA5maY4jnd3Z7xh.jpg"
     },
     {
      "puesto": 44,
      "id": "tt1448754",
      "tipo": "movie",
-     "nombre": "Thanksgiving",
+     "nombre": "Viernes negro",
      "anio": "2023",
-     "generos": [],
+     "generos": [
+      "Terror",
+      "Misterio"
+     ],
      "netflix": "Thanksgiving",
-     "reserva": "2026-11-08"
+     "reserva": "2026-11-08",
+     "nombre_original": "Thanksgiving",
+     "sinopsis": "Después de que un disturbio termina en tragedia en el Viernes Negro, un misterioso asesino inspirado en el Día de Acción de Gracias aterroriza Plymouth Massachusetts – el lugar donde nació esa festividad (norteamericana).",
+     "fondo": "https://image.tmdb.org/t/p/original/ktHEdqmMWC1wdfPRMRCTZe2OISL.jpg",
+     "nota": "6.2",
+     "poster": "https://image.tmdb.org/t/p/w500/z4LWnCBeAl6ifC9MCL20P80rxv8.jpg"
     },
     {
      "puesto": 45,
      "id": "tt3276924",
      "tipo": "movie",
-     "nombre": "Heist",
+     "nombre": "El Golpe del Siglo",
      "anio": "2015",
-     "generos": [],
+     "generos": [
+      "Acción",
+      "Crimen",
+      "Suspense",
+      "Drama",
+      "Película de TV"
+     ],
      "netflix": "Heist",
-     "reserva": "2026-11-08"
+     "reserva": "2026-11-08",
+     "nombre_original": "Heist",
+     "sinopsis": "Un padre no tiene los medios para pagar el tratamiento médico de su hija. Como último recurso, se asocia con un codicioso compañero de trabajo para robar un casino. Cuando las cosas van mal, se ven obligados a secuestrar un autobús de la ciudad.",
+     "fondo": "https://image.tmdb.org/t/p/original/py92vTBXC2lpFXWvrvlDE9b6gU4.jpg",
+     "nota": "6.1",
+     "poster": "https://image.tmdb.org/t/p/w500/yUwqfJ1us0jtyuPiV2gEItqzKdK.jpg"
     }
    ]
   },
@@ -264,28 +472,51 @@
      "puesto": 1,
      "id": "tt8014982",
      "tipo": "series",
-     "nombre": "The Body",
+     "nombre": "El cuerpo",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Body"
+     "generos": [
+      "Misterio",
+      "Drama"
+     ],
+     "netflix": "The Body",
+     "nombre_original": "The Body",
+     "sinopsis": "En la noche de Halloween, un equipo de baile femenino cae en la culpa católica, deseos impíos y visiones fantasmales luego de que una iniciación se va al diablo.",
+     "fondo": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+     "nota": "8.1",
+     "poster": "https://image.tmdb.org/t/p/w500/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg"
     },
     {
      "puesto": 2,
      "id": "tt37762350",
      "tipo": "series",
-     "nombre": "Under Siege",
+     "nombre": "Palacio",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Under Siege"
+     "generos": [
+      "Drama",
+      "Crimen"
+     ],
+     "netflix": "Under Siege",
+     "nombre_original": "Under Siege",
+     "sinopsis": "Noviembre de 1985: el M-19 se toma el Palacio de Justicia en Bogotá, desatando una jornada de violencia que cambiará a Colombia para siempre. Entre el fuego cruzado, rehenes desesperados, un ejército implacable y una guerrilla dispuesta a perderlo todo, la nación presencia por primera vez la guerra destrozando el corazón de la ciudad. Las consecuencias de la toma dejarán una huella indeleble en los sobrevivientes y en las familias que buscarán justicia durante décadas. A las 27 horas de horror le seguirán 40 años de preguntas sin resolver.",
+     "fondo": "https://image.tmdb.org/t/p/original/4GTqXYOKpd1BbDsSJoYyiM8dUv8.jpg",
+     "nota": "6.4",
+     "poster": "https://image.tmdb.org/t/p/w500/ju6k9yjDo4kmGq2nylFtBCSmfML.jpg"
     },
     {
      "puesto": 3,
      "id": "tt39390491",
      "tipo": "series",
-     "nombre": "Alicia's Law",
+     "nombre": "La ley de Alicia",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Alicia's Law"
+     "generos": [
+      "Drama"
+     ],
+     "netflix": "Alicia's Law",
+     "nombre_original": "Alicia's Law",
+     "sinopsis": "Cuando la idílica vida de Alicia se derrumba, decide retomar su carrera de abogada y descubre que reconstruirla significa tener que reinventarse como madre, esposa y mujer.",
+     "fondo": "https://image.tmdb.org/t/p/original/yb58l4VGT687EbQAYjc6ecPRjmg.jpg",
+     "nota": "5.3",
+     "poster": "https://image.tmdb.org/t/p/w500/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg"
     },
     {
      "puesto": 4,
@@ -293,17 +524,33 @@
      "tipo": "series",
      "nombre": "The Trials of Karen Read",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Trials of Karen Read"
+     "generos": [
+      "Crimen",
+      "Documental",
+      "Drama"
+     ],
+     "netflix": "The Trials of Karen Read",
+     "fondo": "https://image.tmdb.org/t/p/original/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
+     "nota": "5.8",
+     "sinopsis": "An accident, a deadly fight or an elaborate cover-up? This true-crime series digs into the murder trials of Karen Read that sparked viral conspiracies.",
+     "poster": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg"
     },
     {
      "puesto": 5,
      "id": "tt36458668",
      "tipo": "series",
-     "nombre": "Dead-End Job",
+     "nombre": "Un trabajo maldito",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Dead-End Job"
+     "generos": [
+      "Misterio",
+      "Drama"
+     ],
+     "netflix": "Dead-End Job",
+     "nombre_original": "Dead-End Job",
+     "sinopsis": "Agobiado por las deudas, un hombre acepta una serie de lucrativos trabajos de medio tiempo, pero sus esfuerzos por ganar dinero desatan una pesadilla.",
+     "fondo": "https://image.tmdb.org/t/p/original/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg",
+     "nota": "7.5",
+     "poster": "https://image.tmdb.org/t/p/w500/vxXNPQjCZkdTWmXZEkgxVVrftex.jpg"
     },
     {
      "puesto": 6,
@@ -311,17 +558,31 @@
      "tipo": "series",
      "nombre": "Salish's 12 Games of Christmas",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Salish's 12 Games of Christmas"
+     "generos": [
+      "Reality"
+     ],
+     "netflix": "Salish's 12 Games of Christmas",
+     "fondo": "https://image.tmdb.org/t/p/original/kIJyyEolrxCOvvOZSfPou9JZujA.jpg",
+     "nota": "10.0",
+     "sinopsis": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it’s too late?",
+     "poster": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
     },
     {
      "puesto": 7,
      "id": "tt44079238",
      "tipo": "series",
-     "nombre": "The Law of Beasts",
+     "nombre": "La ley de las bestias",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Law of Beasts"
+     "generos": [
+      "Crimen",
+      "Drama"
+     ],
+     "netflix": "The Law of Beasts",
+     "nombre_original": "The Law of Beasts",
+     "sinopsis": "La historia comienza tras el brutal asesinato de cuatro niños en Polonia. El caso sitúa a la comandante e investigadora principal Anna Berz y a la psiquiatra Agnieszka Grabska ante la misión de evaluar la salud mental del principal sospechoso, Mariusz Trynkiewicz. Bajo presión, ambas toman una decisión profesional que marcará y fracturará su relación.",
+     "fondo": "https://image.tmdb.org/t/p/original/9ims6WUxFggBrlmgA9Rew1Co5MD.jpg",
+     "nota": "6.7",
+     "poster": "https://image.tmdb.org/t/p/w500/u7hQSvHz05x3Z6avbLDDhGuKgE8.jpg"
     },
     {
      "puesto": 8,
@@ -329,37 +590,69 @@
      "tipo": "series",
      "nombre": "Lupin",
      "anio": "2021",
-     "generos": [],
-     "netflix": "Lupin"
+     "generos": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+     ],
+     "netflix": "Lupin",
+     "sinopsis": "Inspirado en las aventuras de Arsène Lupin, el caballeroso ladrón Assane Diop se propone vengar a su padre de las injusticias sufridas a manos de una familia adinerada.",
+     "fondo": "https://image.tmdb.org/t/p/original/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
+     "nota": "7.5",
+     "poster": "https://image.tmdb.org/t/p/w500/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg"
     },
     {
      "puesto": 9,
      "id": "tt13720112",
      "tipo": "series",
-     "nombre": "The Empress",
+     "nombre": "La emperatriz",
      "anio": "2022",
-     "generos": [],
-     "netflix": "The Empress"
+     "generos": [
+      "Drama"
+     ],
+     "netflix": "The Empress",
+     "nombre_original": "The Empress",
+     "sinopsis": "La rebelde Isabel se enamora del emperador Francisco y se convierte en su inesperada esposa. Ahora, hace parte de un mundo de tensión e intriga en la corte vienesa.",
+     "fondo": "https://image.tmdb.org/t/p/original/lnPf1rCmSgcowbhMPH4M1avSApm.jpg",
+     "nota": "7.8",
+     "poster": "https://image.tmdb.org/t/p/w500/dkQIQCGPyoadFNvzZMgjtxFH3OH.jpg"
     },
     {
      "puesto": 24,
      "id": "tt38707741",
      "tipo": "series",
-     "nombre": "Murder in Galicia",
+     "nombre": "El crimen de Pazos",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Crimen",
+      "Misterio",
+      "Drama"
+     ],
      "netflix": "Murder in Galicia",
-     "reserva": "2026-11-22"
+     "reserva": "2026-11-22",
+     "nombre_original": "Murder in Galicia",
+     "sinopsis": "En el tranquilo pueblo de Pazos, Aniceto (Miguel Borines) y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo. Mientras Irene lucha por su vida en el hospital, Elías (Tristán Ulloa), un sargento de la Guardia Civil convencido de que Aniceto es el autor del crimen, se enfrenta a un sistema que le parece que no está dispuesto a escuchar sus advertencias ni a proteger a la víctima. Con Aniceto en libertad y la vida de Irene pendiendo de un hilo, ¿saldrá la verdad a la luz antes de que sea demasiado tarde?",
+     "fondo": "https://image.tmdb.org/t/p/original/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
+     "nota": "6.2",
+     "poster": "https://image.tmdb.org/t/p/w500/pk7ewQL2vAxtit0YmDEURmAInS9.jpg"
     },
     {
      "puesto": 29,
      "id": "tt37214564",
      "tipo": "series",
-     "nombre": "ChiaroScuro",
+     "nombre": "El claroscuro",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Comedia",
+      "Crimen"
+     ],
      "netflix": "ChiaroScuro",
-     "reserva": "2026-11-22"
+     "reserva": "2026-11-22",
+     "nombre_original": "ChiaroScuro",
+     "sinopsis": "Tras hallarse un cadáver en un museo romano, un experto en arte recurre a su instinto y su talento para ayudar a la policía a resolver un misterio relacionado con su pasado.",
+     "fondo": "https://image.tmdb.org/t/p/original/wM62vjwgxjQTlXX76xmQS1T49O2.jpg",
+     "nota": "7.9",
+     "poster": "https://image.tmdb.org/t/p/w500/m9eZy0jzWCHSUUzbzIpysOrLgFb.jpg"
     },
     {
      "puesto": 35,
@@ -367,9 +660,15 @@
      "tipo": "series",
      "nombre": "Taken: Natalee Holloway",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Documental"
+     ],
      "netflix": "Taken: Natalee Holloway",
-     "reserva": "2026-11-15"
+     "reserva": "2026-11-15",
+     "fondo": "https://image.tmdb.org/t/p/original/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg",
+     "nota": "7.4",
+     "sinopsis": "Explores the 2005 disappearance of 18-year-old Natalee Holloway during a graduation trip to Aruba and her mother Beth's two-decade search for answers and justice.",
+     "poster": "https://image.tmdb.org/t/p/w500/rKyjcuSbsDDDcIisa6cx5k5yQNa.jpg"
     },
     {
      "puesto": 37,
@@ -377,19 +676,33 @@
      "tipo": "series",
      "nombre": "Power",
      "anio": "2014",
-     "generos": [],
+     "generos": [
+      "Crimen",
+      "Drama"
+     ],
      "netflix": "Power",
-     "reserva": "2026-11-15"
+     "reserva": "2026-11-15",
+     "sinopsis": "El adinerado propietario de un club nocturno de Nueva York frecuentado por la élite lleva una doble vida como narcotraficante.",
+     "fondo": "https://image.tmdb.org/t/p/original/dffs8IiPXyo8lcd1Y1ObqiJG35T.jpg",
+     "nota": "8.1",
+     "poster": "https://image.tmdb.org/t/p/w500/ctftzvyj8b0odco7EoS9VfJhf7K.jpg"
     },
     {
      "puesto": 38,
      "id": "tt38681812",
      "tipo": "series",
-     "nombre": "Anaesthesia",
+     "nombre": "Anestesia",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Drama"
+     ],
      "netflix": "Anaesthesia",
-     "reserva": "2026-11-15"
+     "reserva": "2026-11-15",
+     "nombre_original": "Anaesthesia",
+     "sinopsis": "Dr. Dawid Łazarz (interpretado por Leszek Lichota), un brillante neurocirujano de una clínica privada cuya vida y carrera se hunden tras una arriesgada operación fallida. Para rehacer su vida, acepta trabajar en un hospital comarcal con menos recursos y mayor presión asistencial, enfrentándose al choque entre la medicina de élite y la realidad del sistema público.",
+     "fondo": "https://image.tmdb.org/t/p/original/7T59rrJSmQoJatZdq5ytboMsuLI.jpg",
+     "nota": "7.3",
+     "poster": "https://image.tmdb.org/t/p/w500/h11NvlBzbTF6P2boA65ITdFSSo4.jpg"
     },
     {
      "puesto": 39,
@@ -397,29 +710,51 @@
      "tipo": "series",
      "nombre": "Doozie's Doghouse",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Animación",
+      "Infantil"
+     ],
      "netflix": "Doozie's Doghouse",
-     "reserva": "2026-11-15"
+     "reserva": "2026-11-15",
+     "fondo": "https://image.tmdb.org/t/p/original/s0QcyTh2EPq53MhunhnsP91uKQl.jpg",
+     "nota": "7.4",
+     "sinopsis": "Dog-loving Doozie uses her creativity and imagination during playtime with her puppy pals.",
+     "poster": "https://image.tmdb.org/t/p/w500/bhFbiSXg7KrwfXkpZfiLDq4QFCt.jpg"
     },
     {
      "puesto": 43,
      "id": "tt42767924",
      "tipo": "series",
-     "nombre": "A Couple of Lies",
+     "nombre": "El intercambio",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Drama",
+      "Misterio"
+     ],
      "netflix": "A Couple of Lies",
-     "reserva": "2026-11-08"
+     "reserva": "2026-11-08",
+     "nombre_original": "A Couple of Lies",
+     "sinopsis": "Durante sus vacaciones, dos parejas en crisis descubren verdades inquietantes sobre su intercambio de casas y sus anfitriones. Thriller basado en la novela de Stefan Ahnhem.",
+     "fondo": "https://image.tmdb.org/t/p/original/wzbO83x1CJqhoKYciDNa3aC37qT.jpg",
+     "nota": "4.9",
+     "poster": "https://image.tmdb.org/t/p/w500/AzfQUkItsa8ZypO5tYKb2f0yNy.jpg"
     },
     {
      "puesto": 49,
      "id": "tt45854934",
      "tipo": "series",
-     "nombre": "The Gift of Deceit",
+     "nombre": "El don de engañar",
      "anio": "2026",
-     "generos": [],
+     "generos": [
+      "Drama"
+     ],
      "netflix": "The Gift of Deceit",
-     "reserva": "2026-11-08"
+     "reserva": "2026-11-08",
+     "nombre_original": "The Gift of Deceit",
+     "sinopsis": "Desesperada por encontrar una cura para la enfermedad desconocida que afecta a su hija, la coleccionista de arte Lúcia Rossetti recurre a una sanadora espiritual. Cuando Lúcia cae víctima de una estafa, se revela una serie de secretos que entrelazan a dos familias marcadas por el amor.",
+     "fondo": "https://image.tmdb.org/t/p/original/gSlWzjRk1QarsB2PrJemCd88wJc.jpg",
+     "nota": "5.9",
+     "poster": "https://image.tmdb.org/t/p/w500/2xP7n3cQ5cvHaoMqmpAKt86feBl.jpg"
     }
    ]
   },
@@ -434,55 +769,106 @@
      "puesto": 1,
      "id": "tt14413964",
      "tipo": "movie",
-     "nombre": "Steps",
+     "nombre": "Hermanastras",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Steps"
+     "generos": [
+      "Animación",
+      "Familia",
+      "Comedia",
+      "Aventura",
+      "Fantasía"
+     ],
+     "netflix": "Steps",
+     "nombre_original": "Steps",
+     "sinopsis": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz.",
+     "fondo": "https://image.tmdb.org/t/p/original/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+     "nota": "7.2",
+     "poster": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg"
     },
     {
      "puesto": 2,
      "id": "tt6611324",
      "tipo": "movie",
-     "nombre": "Guarding Stars",
+     "nombre": "Cómo proteger a una estrella",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Guarding Stars"
+     "generos": [
+      "Romance",
+      "Comedia"
+     ],
+     "netflix": "Guarding Stars",
+     "nombre_original": "Guarding Stars",
+     "sinopsis": "En esta comedia romántica llena de acción, una guardaespaldas (Leighton Meester) se enamora del famoso actor (Jared Padalecki) al que debe proteger durante Navidad.",
+     "fondo": "https://image.tmdb.org/t/p/original/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+     "nota": "6.7",
+     "poster": "https://image.tmdb.org/t/p/w500/wQUXEPumBrVJR3Fe9h0xnwcnyFp.jpg"
     },
     {
      "puesto": 3,
      "id": "tt36413910",
      "tipo": "movie",
-     "nombre": "The Mosquito Bowl",
+     "nombre": "The Mosquito Bowl: Un partido en plena guerra",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Mosquito Bowl"
+     "generos": [
+      "Bélica",
+      "Drama"
+     ],
+     "netflix": "The Mosquito Bowl",
+     "nombre_original": "The Mosquito Bowl",
+     "sinopsis": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
+     "fondo": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+     "nota": "7.5",
+     "poster": "https://image.tmdb.org/t/p/w500/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg"
     },
     {
      "puesto": 4,
      "id": "tt37267166",
      "tipo": "movie",
-     "nombre": "The Hunchback, Soul of Paris",
+     "nombre": "Quasimodo, el alma de París",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Hunchback, Soul of Paris"
+     "generos": [
+      "Drama"
+     ],
+     "netflix": "The Hunchback, Soul of Paris",
+     "nombre_original": "The Hunchback, Soul of Paris",
+     "sinopsis": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
+     "fondo": "https://image.tmdb.org/t/p/original/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+     "nota": "6.7",
+     "poster": "https://image.tmdb.org/t/p/w500/bde3VFwOQuidv0RnXoOwFFYVOyS.jpg"
     },
     {
      "puesto": 5,
      "id": "tt22084616",
      "tipo": "movie",
-     "nombre": "Spider-Man: Brand New Day",
+     "nombre": "Spider-Man: Un nuevo día",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Spider-Man: Brand New Day"
+     "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "netflix": "Spider-Man: Brand New Day",
+     "nombre_original": "Spider-Man: Brand New Day",
+     "sinopsis": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado.",
+     "fondo": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+     "nota": "8.0",
+     "poster": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg"
     },
     {
      "puesto": 7,
      "id": "tt27050858",
      "tipo": "movie",
-     "nombre": "Drishyam: The Conclusion",
+     "nombre": "दृश्यम: आखिरी हिस्सा",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Drishyam: The Conclusion"
+     "generos": [
+      "Crimen",
+      "Suspense"
+     ],
+     "netflix": "Drishyam: The Conclusion",
+     "nombre_original": "Drishyam: The Conclusion",
+     "fondo": "https://image.tmdb.org/t/p/original/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+     "nota": "7.9",
+     "sinopsis": "Follows the Salgaonkar family as they try to cover up a murder.",
+     "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg"
     },
     {
      "puesto": 8,
@@ -490,17 +876,31 @@
      "tipo": "movie",
      "nombre": "All for Christmas",
      "anio": "2026",
-     "generos": [],
-     "netflix": "All for Christmas"
+     "generos": [
+      "Romance",
+      "Comedia"
+     ],
+     "netflix": "All for Christmas",
+     "fondo": "https://image.tmdb.org/t/p/original/umIrgCdfDgZXXlzMCkLk38CURs.jpg",
+     "nota": "6.7",
+     "sinopsis": "Follows a podcaster forced to test love online through a dating-app partnership, connecting with a mystery man. What she doesn't know is that he's the rugged renovator transforming her grandmother's Christmas Eve venue.",
+     "poster": "https://image.tmdb.org/t/p/w500/nTGaI42KKPH8qongGzygDFcQriS.jpg"
     },
     {
      "puesto": 9,
      "id": "tt47597255",
      "tipo": "movie",
-     "nombre": "Rob Lowe: The Outsider",
+     "nombre": "Rob Lowe: El marginado",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Rob Lowe: The Outsider"
+     "generos": [
+      "Documental"
+     ],
+     "netflix": "Rob Lowe: The Outsider",
+     "nombre_original": "Rob Lowe: The Outsider",
+     "sinopsis": "En este documental, Rob Lowe, una de las figuras más prominentes de Hollywood, reconstruye décadas de fama, obstáculos y nuevos comienzos.",
+     "fondo": "https://image.tmdb.org/t/p/original/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg",
+     "nota": "6.0",
+     "poster": "https://image.tmdb.org/t/p/w500/y3XuUpU1MTuropNrTkg5CAbnkN7.jpg"
     },
     {
      "puesto": 10,
@@ -508,80 +908,152 @@
      "tipo": "movie",
      "nombre": "Heartland",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Heartland"
+     "generos": [
+      "Suspense",
+      "Misterio"
+     ],
+     "netflix": "Heartland",
+     "sinopsis": "La antigua estrella del country Misty Jones sale de su retiro de 20 años para investigar la desaparición de su sobrina, Charlie Heart, una prometedora cantante, y acaba enfrentándose tanto a su propio pasado como al lado más turbio de Nashville. Su búsqueda la lleva a descubrir una ciudad donde nadie, ni siquiera ella, es quien parece ser.",
+     "fondo": "https://image.tmdb.org/t/p/original/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
+     "nota": "6.2",
+     "poster": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg"
     },
     {
      "puesto": 11,
      "id": "tt39370926",
      "tipo": "movie",
-     "nombre": "Never Surrender",
+     "nombre": "No nos rendimos",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Never Surrender"
+     "generos": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+     ],
+     "netflix": "Never Surrender",
+     "nombre_original": "Never Surrender",
+     "sinopsis": "Cuando una peligrosa banda asalta su remota casa, un veterano atormentado por la culpa debe unir fuerzas con sus nietos, a quienes apenas conoce, para poder sobrevivir.",
+     "fondo": "https://image.tmdb.org/t/p/original/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
+     "nota": "6.9",
+     "poster": "https://image.tmdb.org/t/p/w500/9wypfSz5OyWnew6mt5hviGw6WhM.jpg"
     },
     {
      "puesto": 12,
      "id": "tt44112113",
      "tipo": "movie",
-     "nombre": "Pacifico",
+     "nombre": "Pacífico",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Pacífico"
+     "generos": [
+      "Aventura",
+      "Drama"
+     ],
+     "netflix": "Pacífico",
+     "nombre_original": "Pacifico",
+     "sinopsis": "Pacífico sigue a un grupo de buceadores que viajan a la isla Malpelo para embarcarse en la aventura de su vida. Durante su última inmersión, desaparecen en el Océano Pacífico cuando una poderosa corriente los separa y los lleva en diferentes direcciones. Sin barco, sin sentido de la orientación y a cientos de millas de tierra firme, cada uno debe enfrentarse a un océano implacable. Mientras tanto, quienes los buscan solo pueden intentar adivinar dónde podrían estar.",
+     "fondo": "https://image.tmdb.org/t/p/original/kmOnUIzPnSkuCBqrx8thG6dXCiW.jpg",
+     "nota": "5.7",
+     "poster": "https://image.tmdb.org/t/p/w500/2cyYr8nWZ4CaWhpDttOm82ghr9M.jpg"
     },
     {
      "puesto": 13,
      "id": "tt39313557",
      "tipo": "movie",
-     "nombre": "The Christmas Switch",
+     "nombre": "El intercambio navideño",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Christmas Switch"
+     "generos": [
+      "Romance",
+      "Comedia"
+     ],
+     "netflix": "The Christmas Switch",
+     "nombre_original": "The Christmas Switch",
+     "sinopsis": "En Navidad, una joven citadina vuelve a su pueblo a encargarse de la tienda familiar para que su hermana trabaje en Estocolmo…, y a ambas les atrae la idea de empezar de cero.",
+     "fondo": "https://image.tmdb.org/t/p/original/tiwSeVdbQSEb1FgjQbZvIGrYvLo.jpg",
+     "nota": "6.5",
+     "poster": "https://image.tmdb.org/t/p/w500/l6xV0nnhK2KgoZzFh4gPopBsVcY.jpg"
     },
     {
      "puesto": 14,
      "id": "tt51547822",
      "tipo": "movie",
-     "nombre": "Chiara Ferragni: Front Facing",
+     "nombre": "Chiara Ferragni: De frente",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Chiara Ferragni: Front Facing"
+     "generos": [
+      "Documental"
+     ],
+     "netflix": "Chiara Ferragni: Front Facing",
+     "nombre_original": "Chiara Ferragni: Front Facing",
+     "sinopsis": "Tras dos años de perfil bajo, Chiara Ferragni habla sin filtros sobre su ascenso desde un pequeño pueblo italiano hasta convertirse en un referente global de las redes sociales y la moda, y profundiza en los momentos más difíciles de su vida reciente:",
+     "fondo": "https://image.tmdb.org/t/p/original/ynyXGFFQsUjDSIPHzba1g0zGgcM.jpg",
+     "nota": "5.9",
+     "poster": "https://image.tmdb.org/t/p/w500/n0geYtJW1HXVrtXWL2gZ840UUXx.jpg"
     },
     {
      "puesto": 15,
      "id": "tt7510222",
      "tipo": "movie",
-     "nombre": "Despicable Me 4",
+     "nombre": "Mi villano favorito 4",
      "anio": "2024",
-     "generos": [],
-     "netflix": "Despicable Me 4"
+     "generos": [
+      "Animación",
+      "Comedia",
+      "Acción",
+      "Ciencia ficción",
+      "Familia"
+     ],
+     "netflix": "Despicable Me 4",
+     "nombre_original": "Despicable Me 4",
+     "sinopsis": "Gru, Lucy y las niñas -Margo, Edith y Agnes- dan la bienvenida a un nuevo miembro en la familia: Gru Junior, que parece llegar con el propósito de ser un suplicio para su padre. Gru tendrá que enfrentarse en esta ocasión a su nueva némesis Maxime Le Mal y su sofisticada y malévola novia Valentina, lo que obligará a la familia a tener que darse a la fuga.",
+     "fondo": "https://image.tmdb.org/t/p/original/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
+     "nota": "6.2",
+     "poster": "https://image.tmdb.org/t/p/w500/iE9Pi1hkiLUm88uF7o9L9Yzl4lW.jpg"
     },
     {
      "puesto": 16,
      "id": "tt32393988",
      "tipo": "movie",
-     "nombre": "Insidious: Out of the Further",
+     "nombre": "La noche del demonio: Están entre nosotros",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Insidious: Out of the Further"
+     "generos": [
+      "Terror",
+      "Suspense"
+     ],
+     "netflix": "Insidious: Out of the Further",
+     "nombre_original": "Insidious: Out of the Further",
+     "sinopsis": "Un trío de acosadores se infiltra en un tranquilo suburbio y obliga a una nueva familia a entrar en el plano astral, donde descubren una verdad aterradora: el Más Allá se está filtrando al mundo real.",
+     "fondo": "https://image.tmdb.org/t/p/original/p40lmrdI4blcAPZQMTPaiy5v5Ym.jpg",
+     "nota": "6.0",
+     "poster": "https://image.tmdb.org/t/p/w500/icc5Tjg14CZH94b0CDBQ2PP8YjH.jpg"
     },
     {
      "puesto": 17,
      "id": "tt30768979",
      "tipo": "movie",
-     "nombre": "Aadarsha Kutumbam House No: 47 - AK 47",
+     "nombre": "Aadarsha Kutumbam House No 47 - AK47",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Ādarsha Kutumbam House No: 47 - AK47"
+     "generos": [
+      "Familia",
+      "Comedia",
+      "Acción"
+     ],
+     "netflix": "Ādarsha Kutumbam House No: 47 - AK47",
+     "nombre_original": "Aadarsha Kutumbam House No: 47 - AK 47",
+     "fondo": "https://image.tmdb.org/t/p/original/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
+     "nota": "5.3",
+     "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg"
     },
     {
      "puesto": 18,
      "id": "tt36823912",
      "tipo": "movie",
-     "nombre": "The Child",
+     "nombre": "El niño",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Child"
+     "generos": [
+      "Drama"
+     ],
+     "netflix": "The Child",
+     "nombre_original": "The Child",
+     "fondo": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+     "nota": "7.7",
+     "poster": "https://image.tmdb.org/t/p/w500/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg"
     },
     {
      "puesto": 19,
@@ -589,17 +1061,33 @@
      "tipo": "movie",
      "nombre": "418",
      "anio": "2026",
-     "generos": [],
-     "netflix": "418"
+     "generos": [
+      "Terror",
+      "Suspense"
+     ],
+     "netflix": "418",
+     "fondo": "https://image.tmdb.org/t/p/original/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg",
+     "nota": "6.5",
+     "sinopsis": "Some doors should never be opened.",
+     "poster": "https://image.tmdb.org/t/p/w500/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg"
     },
     {
      "puesto": 20,
      "id": "tt38793125",
      "tipo": "movie",
-     "nombre": "Collision Course",
+     "nombre": "Colisión",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Collision Course"
+     "generos": [
+      "Suspense",
+      "Drama",
+      "Crimen"
+     ],
+     "netflix": "Collision Course",
+     "nombre_original": "Collision Course",
+     "sinopsis": "En plena crisis económica, un grupo de atracadores asalta un banco de Madrid y desencadena una serie de acontecimientos imprevisibles. Lo que al principio parece un robo más se convierte en un juego de engaños, miedo y supervivencia, donde cada decisión cuenta, cada gesto esconde algo y todos buscan evitar algo más que ir la cárcel.",
+     "fondo": "https://image.tmdb.org/t/p/original/uI3kWI7kGW5E0F8WduewgQYPt34.jpg",
+     "nota": "6.2",
+     "poster": "https://image.tmdb.org/t/p/w500/wnoCQo9N5m3ay00KRx20d4axRPJ.jpg"
     }
    ]
   },
@@ -616,17 +1104,33 @@
      "tipo": "series",
      "nombre": "The Trials of Karen Read",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Trials of Karen Read"
+     "generos": [
+      "Crimen",
+      "Documental",
+      "Drama"
+     ],
+     "netflix": "The Trials of Karen Read",
+     "fondo": "https://image.tmdb.org/t/p/original/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
+     "nota": "5.8",
+     "sinopsis": "An accident, a deadly fight or an elaborate cover-up? This true-crime series digs into the murder trials of Karen Read that sparked viral conspiracies.",
+     "poster": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg"
     },
     {
      "puesto": 2,
      "id": "tt8014982",
      "tipo": "series",
-     "nombre": "The Body",
+     "nombre": "El cuerpo",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Body"
+     "generos": [
+      "Misterio",
+      "Drama"
+     ],
+     "netflix": "The Body",
+     "nombre_original": "The Body",
+     "sinopsis": "En la noche de Halloween, un equipo de baile femenino cae en la culpa católica, deseos impíos y visiones fantasmales luego de que una iniciación se va al diablo.",
+     "fondo": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+     "nota": "8.1",
+     "poster": "https://image.tmdb.org/t/p/w500/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg"
     },
     {
      "puesto": 3,
@@ -634,17 +1138,33 @@
      "tipo": "series",
      "nombre": "From",
      "anio": "2022",
-     "generos": [],
-     "netflix": "From"
+     "generos": [
+      "Misterio",
+      "Drama",
+      "Ciencia ficción y fantasía"
+     ],
+     "netflix": "From",
+     "sinopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de América que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
+     "fondo": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+     "nota": "7.7",
+     "poster": "https://image.tmdb.org/t/p/w500/7H1rEGj8dAhYJKSCpud17m86Ca6.jpg"
     },
     {
      "puesto": 4,
      "id": "tt31038430",
      "tipo": "series",
-     "nombre": "The Hunting Wives",
+     "nombre": "Las Esposas Cazadoras",
      "anio": "2025",
-     "generos": [],
-     "netflix": "The Hunting Wives"
+     "generos": [
+      "Drama",
+      "Misterio"
+     ],
+     "netflix": "The Hunting Wives",
+     "nombre_original": "The Hunting Wives",
+     "sinopsis": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato",
+     "fondo": "https://image.tmdb.org/t/p/original/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+     "nota": "6.8",
+     "poster": "https://image.tmdb.org/t/p/w500/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg"
     },
     {
      "puesto": 6,
@@ -652,17 +1172,31 @@
      "tipo": "series",
      "nombre": "Salish's 12 Games of Christmas",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Salish's 12 Games of Christmas"
+     "generos": [
+      "Reality"
+     ],
+     "netflix": "Salish's 12 Games of Christmas",
+     "fondo": "https://image.tmdb.org/t/p/original/kIJyyEolrxCOvvOZSfPou9JZujA.jpg",
+     "nota": "10.0",
+     "sinopsis": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it’s too late?",
+     "poster": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg"
     },
     {
      "puesto": 7,
      "id": "tt38336631",
      "tipo": "series",
-     "nombre": "The Blue Road",
+     "nombre": "El camino azul",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Blue Road"
+     "generos": [
+      "Crimen",
+      "Misterio"
+     ],
+     "netflix": "The Blue Road",
+     "nombre_original": "The Blue Road",
+     "sinopsis": "Dos inspectores colaboran tras una oleada de asesinatos brutales y mensajes en clave que trascienden fronteras. La verdad, sin embargo, acecha peligrosamente cerca.",
+     "fondo": "https://image.tmdb.org/t/p/original/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
+     "nota": "7.9",
+     "poster": "https://image.tmdb.org/t/p/w500/knb9JmYjCpBfMxFRfGhslV8fzxV.jpg"
     },
     {
      "puesto": 8,
@@ -670,17 +1204,31 @@
      "tipo": "series",
      "nombre": "Danny Go!",
      "anio": "2020",
-     "generos": [],
-     "netflix": "Danny Go!"
+     "generos": [
+      "Infantil"
+     ],
+     "netflix": "Danny Go!",
+     "fondo": "https://image.tmdb.org/t/p/original/kdf8S6J2z4FfXKhlM5x8UUeJCjD.jpg",
+     "nota": "8.2",
+     "sinopsis": "Danny Go! is a live-action educational children’s show filled with music, learning and silliness. Created in 2019 by 3 childhood friends in Charlotte, North Carolina, the purpose of the show is to inspire creativity, confidence and kindness in kids from ages 2-7.",
+     "poster": "https://image.tmdb.org/t/p/w500/fB0oxr8ewSr7Cb37sRZ3LHCg970.jpg"
     },
     {
      "puesto": 9,
      "id": "tt44079238",
      "tipo": "series",
-     "nombre": "The Law of Beasts",
+     "nombre": "La ley de las bestias",
      "anio": "2026",
-     "generos": [],
-     "netflix": "The Law of Beasts"
+     "generos": [
+      "Crimen",
+      "Drama"
+     ],
+     "netflix": "The Law of Beasts",
+     "nombre_original": "The Law of Beasts",
+     "sinopsis": "La historia comienza tras el brutal asesinato de cuatro niños en Polonia. El caso sitúa a la comandante e investigadora principal Anna Berz y a la psiquiatra Agnieszka Grabska ante la misión de evaluar la salud mental del principal sospechoso, Mariusz Trynkiewicz. Bajo presión, ambas toman una decisión profesional que marcará y fracturará su relación.",
+     "fondo": "https://image.tmdb.org/t/p/original/9ims6WUxFggBrlmgA9Rew1Co5MD.jpg",
+     "nota": "6.7",
+     "poster": "https://image.tmdb.org/t/p/w500/u7hQSvHz05x3Z6avbLDDhGuKgE8.jpg"
     },
     {
      "puesto": 10,
@@ -688,17 +1236,34 @@
      "tipo": "series",
      "nombre": "Mark Rober's CrunchLabs",
      "anio": "2025",
-     "generos": [],
-     "netflix": "Mark Rober's CrunchLabs"
+     "generos": [
+      "Familia",
+      "Documental"
+     ],
+     "netflix": "Mark Rober's CrunchLabs",
+     "sinopsis": "Bienvenido a CrunchLabs, un patio de juegos científico donde Mark Rober, ex ingeniero de la NASA convertido en YouTuber, afronta desafíos que llevan la creatividad al límite.",
+     "fondo": "https://image.tmdb.org/t/p/original/uqcUOKfJviztoNhiKxNXq7SBdUa.jpg",
+     "nota": "6.9",
+     "poster": "https://image.tmdb.org/t/p/w500/ppEXlChC27GBXdRj93Qq3uvCBBD.jpg"
     },
     {
      "puesto": 11,
      "id": "tt27995113",
      "tipo": "series",
-     "nombre": "Black Doves",
+     "nombre": "Palomas negras",
      "anio": "2024",
-     "generos": [],
-     "netflix": "Black Doves"
+     "generos": [
+      "Acción y aventura",
+      "Drama",
+      "Misterio",
+      "Crimen"
+     ],
+     "netflix": "Black Doves",
+     "nombre_original": "Black Doves",
+     "sinopsis": "Cuando una espía con una doble vida se entera del asesinato de su amante, se une a un viejo amigo sicario para encontrar la verdad... y cobrar venganza.",
+     "fondo": "https://image.tmdb.org/t/p/original/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
+     "nota": "7.2",
+     "poster": "https://image.tmdb.org/t/p/w500/3f9jMEug9je89YMT1Pkx7twcgwV.jpg"
     },
     {
      "puesto": 12,
@@ -713,37 +1278,66 @@
      "puesto": 13,
      "id": "tt13720112",
      "tipo": "series",
-     "nombre": "The Empress",
+     "nombre": "La emperatriz",
      "anio": "2022",
-     "generos": [],
-     "netflix": "The Empress"
+     "generos": [
+      "Drama"
+     ],
+     "netflix": "The Empress",
+     "nombre_original": "The Empress",
+     "sinopsis": "La rebelde Isabel se enamora del emperador Francisco y se convierte en su inesperada esposa. Ahora, hace parte de un mundo de tensión e intriga en la corte vienesa.",
+     "fondo": "https://image.tmdb.org/t/p/original/lnPf1rCmSgcowbhMPH4M1avSApm.jpg",
+     "nota": "7.8",
+     "poster": "https://image.tmdb.org/t/p/w500/dkQIQCGPyoadFNvzZMgjtxFH3OH.jpg"
     },
     {
      "puesto": 14,
      "id": "tt36951910",
      "tipo": "series",
-     "nombre": "Always on Call",
+     "nombre": "Servicio De Urgencias",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Always on Call"
+     "generos": [
+      "Drama"
+     ],
+     "netflix": "Always on Call",
+     "nombre_original": "Always on Call",
+     "sinopsis": "Tras romper los protocolos en una emergencia fuera de horario, Sofia Karimi —una cirujana brillante pero impaciente— es trasladada a una caótica clínica de urgencias para intentar salvar su carrera. En este entorno desbordado por la falta de personal, las presiones políticas y los conflictos internos de un equipo exhausto, Sofia encuentra algo que no esperaba: compañerismo, calidez y amor. A medida que se adapta, deberá decidir entre seguir persiguiendo su ambición en solitario o formar parte de una nueva familia profesional y personal.",
+     "fondo": "https://image.tmdb.org/t/p/original/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
+     "nota": "6.9",
+     "poster": "https://image.tmdb.org/t/p/w500/vELHjt7hyu9l9T3ZbwBtxNYzDNp.jpg"
     },
     {
      "puesto": 15,
      "id": "tt38681811",
      "tipo": "series",
-     "nombre": "Toos: The Van Der Valk Kidnapping",
+     "nombre": "El secuestro de Toos van der Valk",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Toos: The Van der Valk Kidnapping"
+     "generos": [
+      "Drama",
+      "Crimen"
+     ],
+     "netflix": "Toos: The Van der Valk Kidnapping",
+     "nombre_original": "Toos: The Van Der Valk Kidnapping",
+     "sinopsis": "1982. Cuando secuestran a la matriarca de una cadena de hoteles neerlandesa, su familia hace un intento desesperado por liberarla. Inspirada en una historia real.",
+     "fondo": "https://image.tmdb.org/t/p/original/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
+     "nota": "7.1",
+     "poster": "https://image.tmdb.org/t/p/w500/yTn41duVqEmiBimV3itSyOpUPnU.jpg"
     },
     {
      "puesto": 16,
      "id": "tt39390491",
      "tipo": "series",
-     "nombre": "Alicia's Law",
+     "nombre": "La ley de Alicia",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Alicia's Law"
+     "generos": [
+      "Drama"
+     ],
+     "netflix": "Alicia's Law",
+     "nombre_original": "Alicia's Law",
+     "sinopsis": "Cuando la idílica vida de Alicia se derrumba, decide retomar su carrera de abogada y descubre que reconstruirla significa tener que reinventarse como madre, esposa y mujer.",
+     "fondo": "https://image.tmdb.org/t/p/original/yb58l4VGT687EbQAYjc6ecPRjmg.jpg",
+     "nota": "5.3",
+     "poster": "https://image.tmdb.org/t/p/w500/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg"
     },
     {
      "puesto": 17,
@@ -751,35 +1345,67 @@
      "tipo": "series",
      "nombre": "Lupin",
      "anio": "2021",
-     "generos": [],
-     "netflix": "Lupin"
+     "generos": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+     ],
+     "netflix": "Lupin",
+     "sinopsis": "Inspirado en las aventuras de Arsène Lupin, el caballeroso ladrón Assane Diop se propone vengar a su padre de las injusticias sufridas a manos de una familia adinerada.",
+     "fondo": "https://image.tmdb.org/t/p/original/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
+     "nota": "7.5",
+     "poster": "https://image.tmdb.org/t/p/w500/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg"
     },
     {
      "puesto": 18,
      "id": "tt39201866",
      "tipo": "series",
-     "nombre": "100 Days of Deception",
+     "nombre": "100 días de engaño",
      "anio": "2026",
-     "generos": [],
-     "netflix": "100 Days of Deception"
+     "generos": [
+      "Acción y aventura",
+      "Drama"
+     ],
+     "netflix": "100 Days of Deception",
+     "nombre_original": "100 Days of Deception",
+     "sinopsis": "Con la esperanza de conseguir su libertad, la mejor carterista de Gyeongseong se infiltra en el Gobierno colonial japonés para robar secretos, pero se enamora del hijo de su objetivo.",
+     "fondo": "https://image.tmdb.org/t/p/original/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+     "nota": "8.8",
+     "poster": "https://image.tmdb.org/t/p/w500/zOSAKuyQfj3HmnvH4HU6GLu9cU8.jpg"
     },
     {
      "puesto": 19,
      "id": "tt27494436",
      "tipo": "series",
-     "nombre": "Stranded with My Mother-in-Law",
+     "nombre": "Aislados con la suegra",
      "anio": "2023",
-     "generos": [],
-     "netflix": "Stranded with my Mother-in-Law"
+     "generos": [
+      "Reality"
+     ],
+     "netflix": "Stranded with my Mother-in-Law",
+     "nombre_original": "Stranded with My Mother-in-Law",
+     "sinopsis": "Personalidades fuertes que chocan. Una suma de dinero que puede cambiarles la vida. ¿Podrán las familias políticas dejar de lado sus diferencias y simplemente llevarse bien?",
+     "fondo": "https://image.tmdb.org/t/p/original/dVo7ITxL3jrMXVsBlqnkJsmVTP8.jpg",
+     "nota": "7.4",
+     "poster": "https://image.tmdb.org/t/p/w500/qcBW0v3VeCXY0YmhldHt43QVh2h.jpg"
     },
     {
      "puesto": 20,
      "id": "tt38707741",
      "tipo": "series",
-     "nombre": "Murder in Galicia",
+     "nombre": "El crimen de Pazos",
      "anio": "2026",
-     "generos": [],
-     "netflix": "Murder in Galicia"
+     "generos": [
+      "Crimen",
+      "Misterio",
+      "Drama"
+     ],
+     "netflix": "Murder in Galicia",
+     "nombre_original": "Murder in Galicia",
+     "sinopsis": "En el tranquilo pueblo de Pazos, Aniceto (Miguel Borines) y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo. Mientras Irene lucha por su vida en el hospital, Elías (Tristán Ulloa), un sargento de la Guardia Civil convencido de que Aniceto es el autor del crimen, se enfrenta a un sistema que le parece que no está dispuesto a escuchar sus advertencias ni a proteger a la víctima. Con Aniceto en libertad y la vida de Irene pendiendo de un hilo, ¿saldrá la verdad a la luz antes de que sea demasiado tarde?",
+     "fondo": "https://image.tmdb.org/t/p/original/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
+     "nota": "6.2",
+     "poster": "https://image.tmdb.org/t/p/w500/pk7ewQL2vAxtit0YmDEURmAInS9.jpg"
     }
    ]
   },
@@ -795,12 +1421,15 @@
      "id": "kitsu:50497",
      "tipo": "series",
      "nombre": "Dragon Ball Super: Beerus",
-     "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50497/poster_image/24c59ad7f8a33219f53fc4d057bca645.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261206%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261206T063049Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=51a1502dd0330d18d6e004e52c6fffe74da78f40b6e4b745d8e931a749e9e0bc",
+     "poster": "https://images.metahub.space/poster/small/tt39395275/img",
      "anio": "2026",
      "generos": [
       "Anime"
      ],
-     "netflix_colombia": "Dragon Ball Super: Beerus (semana 2026-10-25, puesto 5)"
+     "netflix_colombia": "Dragon Ball Super: Beerus (semana 2026-10-25, puesto 5)",
+     "sinopsis": "Edición «mejorada» de «Dragon Ball Super» que incluye una gran cantidad de escenas nuevas y redibujadas, una narrativa reconstruida y un apartado visual actualizado para ofrecer una representación más fiel e inmersiva del manga original de Akira Toriyama.",
+     "fondo": "https://image.tmdb.org/t/p/original/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+     "nota": "9.6"
     },
     {
      "puesto": 2,
@@ -812,7 +1441,10 @@
      "generos": [
       "Anime"
      ],
-     "netflix_colombia": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I (semana 2026-10-04, puesto 3)"
+     "netflix_colombia": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I (semana 2026-10-04, puesto 3)",
+     "sinopsis": "Tanjirō Kamado es un chico que se unió a una organización dedicada a cazar demonios después de que su hermana menor, Nezuko, fuera convertida. Mientras los miembros de la organización y los Pilares participaban en un programa de entrenamiento grupal, como preparación para la inminente batalla contra los demonios, Muzan Kibutsuji aparece en la Mansión Ubuyashiki. Con el jefe de la organización en peligro, Tanjirō y los Pilares corren hacia la mansión, pero son arrastrados a un espacio misterioso por obra de Kibutsuji. El lugar al que han caído Tanjirō y los cazadores es el bastión de los demonios: el Castillo Infinito. Así, el campo de batalla queda establecido para dar fin a la guerra entre humanos y demonios.",
+     "fondo": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+     "nota": "8.3"
     },
     {
      "puesto": 3,
@@ -824,7 +1456,10 @@
      "generos": [
       "Anime"
      ],
-     "netflix_colombia": "Devil May Cry (semana 2026-05-24, puesto 9)"
+     "netflix_colombia": "Devil May Cry (semana 2026-05-24, puesto 9)",
+     "sinopsis": "The second season of the Netflix Devil May Cry series.\n\nA war between worlds ignites as Dante confronts his own devils and must battle the only force that mirrors his own: his estranged twin brother, Vergil.",
+     "fondo": "https://media.kitsu.app/anime/49841/cover_image/5b4cfb4132eafdd1f88174ee37e67ebe.jpg",
+     "nota": "7.6"
     },
     {
      "puesto": 4,
@@ -836,7 +1471,10 @@
      "generos": [
       "Anime"
      ],
-     "netflix_colombia": "BAKI-DOU: The Invincible Samurai (semana 2026-03-08, puesto 4)"
+     "netflix_colombia": "BAKI-DOU: The Invincible Samurai (semana 2026-03-08, puesto 4)",
+     "sinopsis": "Baki y los luchadores de la arena subterránea deben combatir una amenaza que regresa de la muerte: Musashi Miyamoto, el mejor samurái de Japón.",
+     "fondo": "https://image.tmdb.org/t/p/original/1M8uW8o6fdDaa3zqmBD2UUKu0VZ.jpg",
+     "nota": "9.0"
     },
     {
      "puesto": 5,
@@ -848,7 +1486,10 @@
      "generos": [
       "Anime"
      ],
-     "netflix_colombia": "Record of Ragnarok (semana 2025-12-21, puesto 7)"
+     "netflix_colombia": "Record of Ragnarok (semana 2025-12-21, puesto 7)",
+     "sinopsis": "Antes de erradicarlos del mundo para siempre, los dioses les dan a los humanos una última oportunidad de probar su valía. ¡Que comiencen las batallas de Ragnarok!",
+     "fondo": "https://image.tmdb.org/t/p/original/6pSkqecoNsxSA467Z28uhVDrjXo.jpg",
+     "nota": "6.6"
     },
     {
      "puesto": 6,
@@ -861,7 +1502,10 @@
       "Anime"
      ],
      "miembros_mal": 2751996,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece.",
+     "fondo": "https://image.tmdb.org/t/p/original/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
+     "nota": "9.0"
     },
     {
      "puesto": 7,
@@ -874,7 +1518,10 @@
       "Anime"
      ],
      "miembros_mal": 384066,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "Shinichi Kudo es un joven detective que consigue esclarecer cualquier misterio, por difícil que sea. Un día, nuestro protagonista descubre los maléficos planes de una peligrosa organización criminal y es envenenado. Sin embargo, el veneno no lo mata, sino que por accidente, lo encoge y lo convierte en un niño de apenas 6 años. Atrapado en este cuerpo, Shinichi, bajo el seudónimo de Conan Edogawa, deberá resolver los casos más difíciles mientras intenta encontrar un antídoto que lo devuelva a la normalidad y hacer lo posible para que su amiga, Ran Mouri, no sospeche quién es realmente el sabiondo Conan...",
+     "fondo": "https://image.tmdb.org/t/p/original/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
+     "nota": "8.5"
     },
     {
      "puesto": 8,
@@ -887,20 +1534,26 @@
       "Anime"
      ],
      "miembros_mal": 263984,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "En la Gran Bretaña de finales del siglo XIX, el joven Jonathan Joestar conoce a su nuevo hermano adoptivo, Dio Brando, quien únicamente quiere usurparle el puesto de heredero de la familia Joestar a Jonathan. No obstante, su plan fracasa y decide usar una máscara de piedra de origen mesoamericano que lo convierte en un vampiro, obteniendo la inmortalidad y poderes sobrenaturales. Jonathan, junto a su maestro del Hamon Will A. Zeppeli y a un matón callejero llamado Robert E.O. Speedwagon, deberá detener y destruir a Dio ahora que su objetivo es dominar a todo el mundo. Serie basada en el famoso manga de mismo nombre. La primera temporada abarca dos arcos argumentales diferentes \"Phantom Blood\" y \"Battle Tendency\".",
+     "fondo": "https://image.tmdb.org/t/p/original/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
+     "nota": "8.6"
     },
     {
      "puesto": 9,
      "id": "kitsu:50021",
      "tipo": "series",
      "nombre": "The Apothecary Diaries Season 3",
-     "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50021/poster_image/86805fd5105a8da9c0d9c34e5d254992.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261206%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261206T063026Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=18ebe4976b1ce3197843d14de2cbdfdbc1244a105d2986158ba66a906177bc9d",
+     "poster": "https://assets.fanart.tv/fanart/the-apothecary-diaries-652a3cdd58995.jpg",
      "anio": "2026",
      "generos": [
       "Anime"
      ],
      "miembros_mal": 244057,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!",
+     "fondo": "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+     "nota": "8.6"
     },
     {
      "puesto": 10,
@@ -913,7 +1566,10 @@
       "Anime"
      ],
      "miembros_mal": 122197,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "Tras morir en un accidente automovilístico, un hombre despierta en otro mundo reencarnado no como un héroe o un mago, sino como una espada inteligente clavada en un altar. Poseyendo habilidades de absorción de poderes, la espada espera pacientemente a que alguien digno la empuñe.\n\nSu destino cambia cuando conoce a Fran, una niña de la raza de los Gatos Negros que huye de una vida de esclavitud tras un ataque de monstruos. Fran empuña la espada, a la que nombra Maestro, y juntos forman un vínculo inquebrantable. Mientras Fran busca evolucionar a su raza —algo que se cree imposible—, Maestro se compromete a ser su fuerza, protegiéndola en un mundo hostil lleno de aventureros, bestias y prejuicios raciales.",
+     "fondo": "https://image.tmdb.org/t/p/original/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
+     "nota": "7.3"
     },
     {
      "puesto": 11,
@@ -926,7 +1582,10 @@
       "Anime"
      ],
      "miembros_mal": 113151,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "Esta serie sigue a Taiki Inomata, un adolescente que asiste a la escuela Eimei y juega en el equipo de bádminton. Todas las mañanas, entrena junto con Chinatsu Kano, una chica que lo tiene enamorado, está en un curso superior y juega en el equipo de baloncesto. Cuando los padres de Chinatsu se mudan al exterior por trabajo, ella va a vivir con la familia de Taiki. Ahora que comparten el mismo techo, él tratará de profundizar el vínculo que los une mientras ambos se esfuerzan por llegar al campeonato nacional con sus respectivos equipos.",
+     "fondo": "https://image.tmdb.org/t/p/original/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
+     "nota": "8.0"
     },
     {
      "puesto": 12,
@@ -939,20 +1598,26 @@
       "Anime"
      ],
      "miembros_mal": 109815,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "Satoko Kirigaya lo tiene todo lo que una noble podría desear, excepto tiempo. Con la vida a punto de expirar, está decidida a casarse bien y enorgullecer a su padre. Pero cuando un despiadado asesino la secuestra, le hace una propuesta desesperada: «Cásate conmigo y lo tendremos todo». Shinpei Goto acepta, solo para obsesionarse peligrosamente. Ahora Satoko debe elegir entre el deber y un amor que podría consumirlos a ambos.",
+     "fondo": "https://image.tmdb.org/t/p/original/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
+     "nota": "8.9"
     },
     {
      "puesto": 13,
      "id": "kitsu:49877",
      "tipo": "series",
      "nombre": "Even the Student Council Has Its Holes!",
-     "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49877/poster_image/4850b0a42082f0554af1dd38bf4e7bfe.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261206%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261206T063032Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=00662e9bbb17ee40e85b00563532266d240d1a41541748c5d0a9872772e51986",
+     "poster": "https://assets.fanart.tv/fanart/there-is-also-a-hole-in-the-student-organization-6acb719d8165b.jpg",
      "anio": "2026",
      "generos": [
       "Anime"
      ],
      "miembros_mal": 99031,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "En la prestigiosa Academia Fujinasu, un instituto privado a las afueras de la ciudad, Ume Mizunoe, una joven entusiasta de la literatura, acepta formar parte del consejo estudiantil para no tener que repetir curso. Sin embargo, los miembros del consejo estudiantil resultan ser un grupo de individuos muy extraños.",
+     "fondo": "https://image.tmdb.org/t/p/original/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+     "nota": "8.5"
     },
     {
      "puesto": 14,
@@ -965,7 +1630,10 @@
       "Anime"
      ],
      "miembros_mal": 96208,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "Just because an anime features a young protagonist does not necessarily mean that it is an appropriate series to show your children. Young Shinnosuke, or Shin-chan for short, is a very creative young boy that lives with his eccentric parents, Misae and Hiroshi, as well as his Prima Donna younger sister, Himawari, and has loads of unique friends to boot. \nEveryday life for little Shin-chan is full of funny (and shocking) moments, most of which stem from his unnatural and sometimes profane use of language, as well as his constant acts of inappropriate behavior. Shin-chan's famous \"elephant\" gag is one of the most defining moments in Crayon Shin-chan, simply because it is the epitome of crude comedy, one of the core themes of the series.Crayon Shin-chan is a hilarious show about the day in the life of a young, curious boy, that captures the awkwardness of growing up as well as the beauty of being true to one's self, no matter what others say.",
+     "fondo": "https://image.tmdb.org/t/p/original/dYJTm5LKiV3CsrIBKi6huImURXe.jpg",
+     "nota": "8.0"
     },
     {
      "puesto": 15,
@@ -978,20 +1646,26 @@
       "Anime"
      ],
      "miembros_mal": 91052,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "Takemichi es un desempleado de 26 años que descubre que la chica con la que salió en secundaria, la que fue su única novia, ha muerto. Tras eso sufre un accidente del cual, al despertar, descubre que se ha transportado a sus años de secundaria. Con ello Takemichi jura que cambiará el futuro y salvará a la chica, y para hacerlo necesita llegar a ser el líder de la banda de delincuentes más salvaje y brutal de Kanto.",
+     "fondo": "https://image.tmdb.org/t/p/original/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
+     "nota": "7.7"
     },
     {
      "puesto": 16,
      "id": "kitsu:50827",
      "tipo": "series",
      "nombre": "The Ramparts of Ice Season 2",
-     "poster": "https://media.kitsu.app/anime/50827/poster_image/medium-9702949398833d0b8dfb5692e813bbad.jpeg",
+     "poster": "https://image.tmdb.org/t/p/w500/n2DMlpO3DPqSmW1r8atuhcIgl7A.jpg",
      "anio": "2026",
      "generos": [
       "Anime"
      ],
      "miembros_mal": 83532,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "A Koyuki le cuesta trabajo conectar con otros. Preferiría pasar sus años escolares sola…, hasta que aparece Minato, que decide derretir los muros de hielo a su alrededor.",
+     "fondo": "https://image.tmdb.org/t/p/original/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+     "nota": "8.7"
     },
     {
      "puesto": 17,
@@ -1004,7 +1678,10 @@
       "Anime"
      ],
      "miembros_mal": 76633,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "Rein el Encantador es un mago de apoyo con la habilidad de mejorar armas y armaduras. Pero cuando lo expulsan de su gremio por la simple razón de que ya ha encantado todo lo que poseen, decide recuperar el poder, ¡literalmente! Rein recuerda todos los encantamientos que alguna vez aplicó al equipo de sus compañeros, recuperando los puntos extra para sí mismo. Pero, ¿acaso no tiene nada mejor que encantar con ellos que un simple traje y una espada de cobre...?",
+     "fondo": "https://image.tmdb.org/t/p/original/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
+     "nota": "8.3"
     },
     {
      "puesto": 18,
@@ -1017,7 +1694,10 @@
       "Anime"
      ],
      "miembros_mal": 69490,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "Kimizuka pasa 3 años como asistente de la misteriosa detective Siesta. Cuando ella muere, él debe regresar a una vida típica de la escuela secundaria. Pero ¿está realmente muerta?",
+     "fondo": "https://image.tmdb.org/t/p/original/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
+     "nota": "6.1"
     },
     {
      "puesto": 19,
@@ -1030,20 +1710,26 @@
       "Anime"
      ],
      "miembros_mal": 69087,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "Rose, una bruja solitaria que vive tranquilamente junto al lago, recibe la petición del caballero al que ama en secreto de preparar una poción de amor... para otra persona. Aunque con el corazón roto, no puede negarse y prefiere atesorar el fugaz tiempo que pasan juntos reuniendo los ingredientes. Y mientras los días transcurren silenciosamente, Rose se aferra a cada momento compartido, temiendo el día en que la poción esté finalmente lista.",
+     "fondo": "https://image.tmdb.org/t/p/original/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
+     "nota": "8.5"
     },
     {
      "puesto": 20,
      "id": "kitsu:48397",
      "tipo": "series",
      "nombre": "A Returner's Magic Should Be Special Season 2",
-     "poster": "https://media.kitsu.app/anime/48397/poster_image/medium-0cbfc13b22520f404d39d1692dce0828.jpeg",
+     "poster": "https://image.tmdb.org/t/p/w500/yiuyTrTGJe4I4XFgI652qSeB6Yn.jpg",
      "anio": "2026",
      "generos": [
       "Anime"
      ],
      "miembros_mal": 65295,
-     "relleno": "mundo"
+     "relleno": "mundo",
+     "sinopsis": "En una tierra dominada por el Dominio de las Sombras, la humanidad ha sido eliminada casi por completo. Para rescatar su planeta de la perdición inminente, seis valientes héroes libran una peligrosa batalla... pero fracasan. Sin embargo, aparece un nuevo rayo de esperanza cuando Desir, uno de los últimos magos, viaja sin saber cómo 13 años atrás en el tiempo. Ahora, armado con los conocimientos de lo que aguarda en el sombrío futuro, ¿será capaz de alterar el curso de la historia y salvar el mundo?",
+     "fondo": "https://image.tmdb.org/t/p/original/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
+     "nota": "6.8"
     }
    ]
   },
@@ -1064,7 +1750,10 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 2751996
+     "miembros_mal": 2751996,
+     "sinopsis": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece.",
+     "fondo": "https://image.tmdb.org/t/p/original/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
+     "nota": "9.0"
     },
     {
      "puesto": 2,
@@ -1076,7 +1765,10 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 384066
+     "miembros_mal": 384066,
+     "sinopsis": "Shinichi Kudo es un joven detective que consigue esclarecer cualquier misterio, por difícil que sea. Un día, nuestro protagonista descubre los maléficos planes de una peligrosa organización criminal y es envenenado. Sin embargo, el veneno no lo mata, sino que por accidente, lo encoge y lo convierte en un niño de apenas 6 años. Atrapado en este cuerpo, Shinichi, bajo el seudónimo de Conan Edogawa, deberá resolver los casos más difíciles mientras intenta encontrar un antídoto que lo devuelva a la normalidad y hacer lo posible para que su amiga, Ran Mouri, no sospeche quién es realmente el sabiondo Conan...",
+     "fondo": "https://image.tmdb.org/t/p/original/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
+     "nota": "8.5"
     },
     {
      "puesto": 3,
@@ -1088,19 +1780,25 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 263984
+     "miembros_mal": 263984,
+     "sinopsis": "En la Gran Bretaña de finales del siglo XIX, el joven Jonathan Joestar conoce a su nuevo hermano adoptivo, Dio Brando, quien únicamente quiere usurparle el puesto de heredero de la familia Joestar a Jonathan. No obstante, su plan fracasa y decide usar una máscara de piedra de origen mesoamericano que lo convierte en un vampiro, obteniendo la inmortalidad y poderes sobrenaturales. Jonathan, junto a su maestro del Hamon Will A. Zeppeli y a un matón callejero llamado Robert E.O. Speedwagon, deberá detener y destruir a Dio ahora que su objetivo es dominar a todo el mundo. Serie basada en el famoso manga de mismo nombre. La primera temporada abarca dos arcos argumentales diferentes \"Phantom Blood\" y \"Battle Tendency\".",
+     "fondo": "https://image.tmdb.org/t/p/original/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
+     "nota": "8.6"
     },
     {
      "puesto": 4,
      "id": "kitsu:50021",
      "tipo": "series",
      "nombre": "The Apothecary Diaries Season 3",
-     "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50021/poster_image/86805fd5105a8da9c0d9c34e5d254992.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261206%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261206T063026Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=18ebe4976b1ce3197843d14de2cbdfdbc1244a105d2986158ba66a906177bc9d",
+     "poster": "https://assets.fanart.tv/fanart/the-apothecary-diaries-652a3cdd58995.jpg",
      "anio": "2026",
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 244057
+     "miembros_mal": 244057,
+     "sinopsis": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!",
+     "fondo": "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+     "nota": "8.6"
     },
     {
      "puesto": 5,
@@ -1112,7 +1810,10 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 122197
+     "miembros_mal": 122197,
+     "sinopsis": "Tras morir en un accidente automovilístico, un hombre despierta en otro mundo reencarnado no como un héroe o un mago, sino como una espada inteligente clavada en un altar. Poseyendo habilidades de absorción de poderes, la espada espera pacientemente a que alguien digno la empuñe.\n\nSu destino cambia cuando conoce a Fran, una niña de la raza de los Gatos Negros que huye de una vida de esclavitud tras un ataque de monstruos. Fran empuña la espada, a la que nombra Maestro, y juntos forman un vínculo inquebrantable. Mientras Fran busca evolucionar a su raza —algo que se cree imposible—, Maestro se compromete a ser su fuerza, protegiéndola en un mundo hostil lleno de aventureros, bestias y prejuicios raciales.",
+     "fondo": "https://image.tmdb.org/t/p/original/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
+     "nota": "7.3"
     },
     {
      "puesto": 6,
@@ -1124,7 +1825,10 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 113151
+     "miembros_mal": 113151,
+     "sinopsis": "Esta serie sigue a Taiki Inomata, un adolescente que asiste a la escuela Eimei y juega en el equipo de bádminton. Todas las mañanas, entrena junto con Chinatsu Kano, una chica que lo tiene enamorado, está en un curso superior y juega en el equipo de baloncesto. Cuando los padres de Chinatsu se mudan al exterior por trabajo, ella va a vivir con la familia de Taiki. Ahora que comparten el mismo techo, él tratará de profundizar el vínculo que los une mientras ambos se esfuerzan por llegar al campeonato nacional con sus respectivos equipos.",
+     "fondo": "https://image.tmdb.org/t/p/original/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
+     "nota": "8.0"
     },
     {
      "puesto": 7,
@@ -1136,19 +1840,25 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 109815
+     "miembros_mal": 109815,
+     "sinopsis": "Satoko Kirigaya lo tiene todo lo que una noble podría desear, excepto tiempo. Con la vida a punto de expirar, está decidida a casarse bien y enorgullecer a su padre. Pero cuando un despiadado asesino la secuestra, le hace una propuesta desesperada: «Cásate conmigo y lo tendremos todo». Shinpei Goto acepta, solo para obsesionarse peligrosamente. Ahora Satoko debe elegir entre el deber y un amor que podría consumirlos a ambos.",
+     "fondo": "https://image.tmdb.org/t/p/original/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
+     "nota": "8.9"
     },
     {
      "puesto": 8,
      "id": "kitsu:49877",
      "tipo": "series",
      "nombre": "Even the Student Council Has Its Holes!",
-     "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49877/poster_image/4850b0a42082f0554af1dd38bf4e7bfe.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261206%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261206T063032Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=00662e9bbb17ee40e85b00563532266d240d1a41541748c5d0a9872772e51986",
+     "poster": "https://assets.fanart.tv/fanart/there-is-also-a-hole-in-the-student-organization-6acb719d8165b.jpg",
      "anio": "2026",
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 99031
+     "miembros_mal": 99031,
+     "sinopsis": "En la prestigiosa Academia Fujinasu, un instituto privado a las afueras de la ciudad, Ume Mizunoe, una joven entusiasta de la literatura, acepta formar parte del consejo estudiantil para no tener que repetir curso. Sin embargo, los miembros del consejo estudiantil resultan ser un grupo de individuos muy extraños.",
+     "fondo": "https://image.tmdb.org/t/p/original/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+     "nota": "8.5"
     },
     {
      "puesto": 9,
@@ -1160,7 +1870,10 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 96208
+     "miembros_mal": 96208,
+     "sinopsis": "Just because an anime features a young protagonist does not necessarily mean that it is an appropriate series to show your children. Young Shinnosuke, or Shin-chan for short, is a very creative young boy that lives with his eccentric parents, Misae and Hiroshi, as well as his Prima Donna younger sister, Himawari, and has loads of unique friends to boot. \nEveryday life for little Shin-chan is full of funny (and shocking) moments, most of which stem from his unnatural and sometimes profane use of language, as well as his constant acts of inappropriate behavior. Shin-chan's famous \"elephant\" gag is one of the most defining moments in Crayon Shin-chan, simply because it is the epitome of crude comedy, one of the core themes of the series.Crayon Shin-chan is a hilarious show about the day in the life of a young, curious boy, that captures the awkwardness of growing up as well as the beauty of being true to one's self, no matter what others say.",
+     "fondo": "https://image.tmdb.org/t/p/original/dYJTm5LKiV3CsrIBKi6huImURXe.jpg",
+     "nota": "8.0"
     },
     {
      "puesto": 10,
@@ -1172,19 +1885,25 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 91052
+     "miembros_mal": 91052,
+     "sinopsis": "Takemichi es un desempleado de 26 años que descubre que la chica con la que salió en secundaria, la que fue su única novia, ha muerto. Tras eso sufre un accidente del cual, al despertar, descubre que se ha transportado a sus años de secundaria. Con ello Takemichi jura que cambiará el futuro y salvará a la chica, y para hacerlo necesita llegar a ser el líder de la banda de delincuentes más salvaje y brutal de Kanto.",
+     "fondo": "https://image.tmdb.org/t/p/original/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
+     "nota": "7.7"
     },
     {
      "puesto": 11,
      "id": "kitsu:50827",
      "tipo": "series",
      "nombre": "The Ramparts of Ice Season 2",
-     "poster": "https://media.kitsu.app/anime/50827/poster_image/medium-9702949398833d0b8dfb5692e813bbad.jpeg",
+     "poster": "https://image.tmdb.org/t/p/w500/n2DMlpO3DPqSmW1r8atuhcIgl7A.jpg",
      "anio": "2026",
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 83532
+     "miembros_mal": 83532,
+     "sinopsis": "A Koyuki le cuesta trabajo conectar con otros. Preferiría pasar sus años escolares sola…, hasta que aparece Minato, que decide derretir los muros de hielo a su alrededor.",
+     "fondo": "https://image.tmdb.org/t/p/original/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+     "nota": "8.7"
     },
     {
      "puesto": 12,
@@ -1196,7 +1915,10 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 76633
+     "miembros_mal": 76633,
+     "sinopsis": "Rein el Encantador es un mago de apoyo con la habilidad de mejorar armas y armaduras. Pero cuando lo expulsan de su gremio por la simple razón de que ya ha encantado todo lo que poseen, decide recuperar el poder, ¡literalmente! Rein recuerda todos los encantamientos que alguna vez aplicó al equipo de sus compañeros, recuperando los puntos extra para sí mismo. Pero, ¿acaso no tiene nada mejor que encantar con ellos que un simple traje y una espada de cobre...?",
+     "fondo": "https://image.tmdb.org/t/p/original/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
+     "nota": "8.3"
     },
     {
      "puesto": 13,
@@ -1208,7 +1930,10 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 69490
+     "miembros_mal": 69490,
+     "sinopsis": "Kimizuka pasa 3 años como asistente de la misteriosa detective Siesta. Cuando ella muere, él debe regresar a una vida típica de la escuela secundaria. Pero ¿está realmente muerta?",
+     "fondo": "https://image.tmdb.org/t/p/original/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
+     "nota": "6.1"
     },
     {
      "puesto": 14,
@@ -1220,19 +1945,25 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 69087
+     "miembros_mal": 69087,
+     "sinopsis": "Rose, una bruja solitaria que vive tranquilamente junto al lago, recibe la petición del caballero al que ama en secreto de preparar una poción de amor... para otra persona. Aunque con el corazón roto, no puede negarse y prefiere atesorar el fugaz tiempo que pasan juntos reuniendo los ingredientes. Y mientras los días transcurren silenciosamente, Rose se aferra a cada momento compartido, temiendo el día en que la poción esté finalmente lista.",
+     "fondo": "https://image.tmdb.org/t/p/original/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
+     "nota": "8.5"
     },
     {
      "puesto": 15,
      "id": "kitsu:48397",
      "tipo": "series",
      "nombre": "A Returner's Magic Should Be Special Season 2",
-     "poster": "https://media.kitsu.app/anime/48397/poster_image/medium-0cbfc13b22520f404d39d1692dce0828.jpeg",
+     "poster": "https://image.tmdb.org/t/p/w500/yiuyTrTGJe4I4XFgI652qSeB6Yn.jpg",
      "anio": "2026",
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 65295
+     "miembros_mal": 65295,
+     "sinopsis": "En una tierra dominada por el Dominio de las Sombras, la humanidad ha sido eliminada casi por completo. Para rescatar su planeta de la perdición inminente, seis valientes héroes libran una peligrosa batalla... pero fracasan. Sin embargo, aparece un nuevo rayo de esperanza cuando Desir, uno de los últimos magos, viaja sin saber cómo 13 años atrás en el tiempo. Ahora, armado con los conocimientos de lo que aguarda en el sombrío futuro, ¿será capaz de alterar el curso de la historia y salvar el mundo?",
+     "fondo": "https://image.tmdb.org/t/p/original/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
+     "nota": "6.8"
     },
     {
      "puesto": 16,
@@ -1244,7 +1975,10 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 63796
+     "miembros_mal": 63796,
+     "sinopsis": "En una tierra en la que los nobles suelen blandir sus espadas, ¡Ars Louvent prefiere usar su habilidad Tasación! Únete a este noble y no demasiado fuerte joven en su viaje para convertir sus pequeños dominios en una fuerza a tener en cuenta, todo ello mientras recorre un mundo repleto de habilidades mágicas. Pero te avisamos: la habilidad Tasación de Ars es mucho más poderosa que cualquier espada y su viaje dará más giros que un guiverno en un laberinto.",
+     "fondo": "https://image.tmdb.org/t/p/original/n493br0MLJHASsqEsUwG5PvxDkN.jpg",
+     "nota": "6.8"
     },
     {
      "puesto": 17,
@@ -1256,7 +1990,10 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 58838
+     "miembros_mal": 58838,
+     "sinopsis": "Comedy shorts featuring various VTuber characters from Hololive agency.(Source: AniList)",
+     "fondo": "https://assets.fanart.tv/fanart/holo-no-graffiti-65584b3093efc.jpg",
+     "nota": "7.8"
     },
     {
      "puesto": 18,
@@ -1268,7 +2005,10 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 56224
+     "miembros_mal": 56224,
+     "sinopsis": "Ashito Aoi, un estudiante de tercer año de preparatoria de Ehime, conoce a Tatsuya Fukuda, un entrenador de la “Liga Juvenil J”. A pesar de que todavía es brusco, Ashito tiene un potencial tan asombroso que el entrenador Fukuda lo invita a participar en las pruebas de su equipo en Tokio. Así empieza a desarrollarse la historia del chico que revolucionará el fútbol en Japón.",
+     "fondo": "https://image.tmdb.org/t/p/original/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
+     "nota": "8.1"
     },
     {
      "puesto": 19,
@@ -1280,7 +2020,10 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 51454
+     "miembros_mal": 51454,
+     "sinopsis": "Una gran heroína yace invicta en su lecho de muerte, lamentando no haber encontrado jamás un enemigo capaz de derrotarla. Nunca imaginó que su destino sería otro que el campo de batalla, y su apacible final la hace desear desesperadamente que las cosas hubieran sido diferentes... Pero cuando de repente despierta en el cuerpo de la joven y frágil Nia Liston, le espera una nueva batalla. Nia es una niña enfermiza, lo que significa que le queda un largo camino por recorrer antes de estar en plena forma. Sin embargo, ahora que ha recibido una segunda oportunidad en la vida, está decidida a conseguir lo que quiere. ¡Esta vez vivirá y morirá por la batalla! ¡Abran paso a la Doncella Despiadada!",
+     "fondo": "https://image.tmdb.org/t/p/original/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
+     "nota": "7.7"
     },
     {
      "puesto": 20,
@@ -1292,7 +2035,10 @@
      "generos": [
       "Anime"
      ],
-     "miembros_mal": 46306
+     "miembros_mal": 46306,
+     "sinopsis": "Corre el año 2800 y Lufas Maphaahl (la tirana de alas negras, gran conquistadora y líder de las Doce Estrellas Celestiales) ha regresado. Un hombre se despierta en el cuerpo de su personaje de MMO 200 años después de su derrota durante un evento creado por un jugador en el juego Exgate Online. Ahora, está atrapado en ese cuerpo. Pero esto no es un juego, es real. Con su reinado habiendo quedado atrás hace mucho tiempo y su legado de miedo, Lufas debe viajar por el mundo de Exgate en busca de respuestas, posibles camaradas y todos los monstruos que su \"muerte\" desató sobre el mundo...",
+     "fondo": "https://image.tmdb.org/t/p/original/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg",
+     "nota": "7.0"
     }
    ]
   }
