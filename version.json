@@ -1,48 +1,60 @@
 {
   "formato": 1,
   "movil": {
-    "version": "0.9.1",
-    "codigo": 901,
+    "version": "0.9.2",
+    "codigo": 902,
     "notas": [
-      "Elegir foto de perfil ahora va mucho más fluido",
-      "Las fotos cargan sin congelar la pantalla"
+      "14 novelas nuevas que sí se ven en Colombia",
+      "Carga con un círculo y más rápida",
+      "Reproductor solo con la interfaz nueva",
+      "Cambiar el nombre del perfil y escribir desde el móvil"
     ],
     "notas_en": [
-      "Choosing a profile photo is much smoother",
-      "Photos load without freezing the screen"
+      "14 new telenovelas available in Colombia",
+      "Faster loading with a spinner",
+      "Player uses only the new interface",
+      "Rename profiles and type from your phone"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.1/MiTV-Mobile-v0.9.1.apk",
-    "tamano": 56197397,
-    "sha256": "4a2c3d5d72c24779ccdc3b2b566fa8f2ee696dc75776efca6e567e35ba1d183b"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.2/MiTV-Mobile-v0.9.2.apk",
+    "tamano": 56385813,
+    "sha256": "3da087f4cb69ea1e0fc1b900ae23c0be1fa60bf0ebabde233ddcaea16cd4de95"
   },
   "tv": {
-    "version": "0.9.1",
-    "codigo": 901,
+    "version": "0.9.2",
+    "codigo": 902,
     "notas": [
-      "Elegir foto de perfil ahora va mucho más fluido",
-      "Las fotos cargan sin congelar la pantalla"
+      "14 novelas nuevas que sí se ven en Colombia",
+      "Carga con un círculo y más rápida",
+      "Reproductor solo con la interfaz nueva",
+      "Cambiar el nombre del perfil y escribir desde el móvil"
     ],
     "notas_en": [
-      "Choosing a profile photo is much smoother",
-      "Photos load without freezing the screen"
+      "14 new telenovelas available in Colombia",
+      "Faster loading with a spinner",
+      "Player uses only the new interface",
+      "Rename profiles and type from your phone"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.1/MiTV-AndroidTV-v0.9.1.apk",
-    "tamano": 54915165,
-    "sha256": "4f134315a9989f9f697ba43c0c8026541e0213128e4fe1f030123a4442ae83ae"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.2/MiTV-AndroidTV-v0.9.2.apk",
+    "tamano": 55046237,
+    "sha256": "8e7b96c3bb17a8b4f44bb79cc7160f725f1c6166bed185c8f208ee924cac2696"
   },
   "ps4": {
-    "version": "0.9.1",
-    "codigo": 901,
+    "version": "0.9.2",
+    "codigo": 902,
     "notas": [
-      "Elegir foto de perfil ahora va mucho más fluido",
-      "Las fotos cargan sin congelar la pantalla"
+      "14 novelas nuevas que sí se ven en Colombia",
+      "Carga con un círculo y más rápida",
+      "Reproductor solo con la interfaz nueva",
+      "Cambiar el nombre del perfil y escribir desde el móvil"
     ],
     "notas_en": [
-      "Choosing a profile photo is much smoother",
-      "Photos load without freezing the screen"
+      "14 new telenovelas available in Colombia",
+      "Faster loading with a spinner",
+      "Player uses only the new interface",
+      "Rename profiles and type from your phone"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.1/MiTV-PS4-v0.9.1.pkg",
-    "tamano": 68616192,
-    "sha256": "ecb82e12f7bce323017d3317dc9bebd89ee4c880648d708fb08bef86f56cd0ce"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.2/MiTV-PS4-v0.9.2.pkg",
+    "tamano": 68747264,
+    "sha256": "ecfe167564af8ac81b6e9f25160d54d080fe2487df1d09f46e1f69412b5ccb42"
   }
 }
