@@ -1,54 +1,54 @@
 {
   "formato": 1,
   "movil": {
-    "version": "0.9.3",
-    "codigo": 903,
+    "version": "0.9.4",
+    "codigo": 904,
     "notas": [
-      "Arreglado «Escribir en la TV»: ahora sale el teclado"
+      "Top 10 en Colombia y en el mundo",
+      "Top 10 de anime en los perfiles de anime",
+      "Solo salen títulos que tienen enlace"
     ],
     "notas_en": [
-      "Fixed «Type on TV»: the keyboard now appears"
+      "Top 10 in Colombia and worldwide",
+      "Anime Top 10 on anime profiles",
+      "Only titles with a link are shown"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.3/MiTV-Mobile-v0.9.3.apk",
-    "tamano": 56385813,
-    "sha256": "4c621a678bbe561bcbfe9478fc3655d0c571130a508fda677d3bcbaab157ab7e"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.4/MiTV-Mobile-v0.9.4.apk",
+    "tamano": 56635756,
+    "sha256": "f0f73d0d4134ba67f0468238486697e1ccaa02e002a5cd2592a1fb66f53624b8"
   },
   "tv": {
-    "version": "0.9.2",
-    "codigo": 902,
+    "version": "0.9.4",
+    "codigo": 904,
     "notas": [
-      "14 novelas nuevas que sí se ven en Colombia",
-      "Carga con un círculo y más rápida",
-      "Reproductor solo con la interfaz nueva",
-      "Cambiar el nombre del perfil y escribir desde el móvil"
+      "Top 10 en Colombia y en el mundo",
+      "Top 10 de anime en los perfiles de anime",
+      "Solo salen títulos que tienen enlace"
     ],
     "notas_en": [
-      "14 new telenovelas available in Colombia",
-      "Faster loading with a spinner",
-      "Player uses only the new interface",
-      "Rename profiles and type from your phone"
+      "Top 10 in Colombia and worldwide",
+      "Anime Top 10 on anime profiles",
+      "Only titles with a link are shown"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.2/MiTV-AndroidTV-v0.9.2.apk",
-    "tamano": 55046237,
-    "sha256": "8e7b96c3bb17a8b4f44bb79cc7160f725f1c6166bed185c8f208ee924cac2696"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.4/MiTV-AndroidTV-v0.9.4.apk",
+    "tamano": 55283892,
+    "sha256": "4137cc313f80659378722b8bd3606e610e28dcf8cb2d45d373d840b82025977a"
   },
   "ps4": {
-    "version": "0.9.2",
-    "codigo": 902,
+    "version": "0.9.4",
+    "codigo": 904,
     "notas": [
-      "14 novelas nuevas que sí se ven en Colombia",
-      "Carga con un círculo y más rápida",
-      "Reproductor solo con la interfaz nueva",
-      "Cambiar el nombre del perfil y escribir desde el móvil"
+      "Top 10 en Colombia y en el mundo",
+      "Top 10 de anime en los perfiles de anime",
+      "Solo salen títulos que tienen enlace"
     ],
     "notas_en": [
-      "14 new telenovelas available in Colombia",
-      "Faster loading with a spinner",
-      "Player uses only the new interface",
-      "Rename profiles and type from your phone"
+      "Top 10 in Colombia and worldwide",
+      "Anime Top 10 on anime profiles",
+      "Only titles with a link are shown"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.2/MiTV-PS4-v0.9.2.pkg",
-    "tamano": 68747264,
-    "sha256": "ecfe167564af8ac81b6e9f25160d54d080fe2487df1d09f46e1f69412b5ccb42"
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.4/MiTV-PS4-v0.9.4.pkg",
+    "tamano": 68943872,
+    "sha256": "8b9c7f0b4fbdbf1385c0bedab253902633aeeb4f41153ab202025c75acf43274"
   }
 }
