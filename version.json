@@ -1,23 +1,17 @@
 {
   "formato": 1,
   "movil": {
-    "version": "0.9.2",
-    "codigo": 902,
+    "version": "0.9.3",
+    "codigo": 903,
     "notas": [
-      "14 novelas nuevas que sí se ven en Colombia",
-      "Carga con un círculo y más rápida",
-      "Reproductor solo con la interfaz nueva",
-      "Cambiar el nombre del perfil y escribir desde el móvil"
+      "Arreglado «Escribir en la TV»: ahora sale el teclado"
     ],
     "notas_en": [
-      "14 new telenovelas available in Colombia",
-      "Faster loading with a spinner",
-      "Player uses only the new interface",
-      "Rename profiles and type from your phone"
+      "Fixed «Type on TV»: the keyboard now appears"
     ],
-    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.2/MiTV-Mobile-v0.9.2.apk",
+    "url": "https://github.com/blurarv1991-crypto/mitv-descargas/releases/download/v0.9.3/MiTV-Mobile-v0.9.3.apk",
     "tamano": 56385813,
-    "sha256": "3da087f4cb69ea1e0fc1b900ae23c0be1fa60bf0ebabde233ddcaea16cd4de95"
+    "sha256": "4c621a678bbe561bcbfe9478fc3655d0c571130a508fda677d3bcbaab157ab7e"
   },
   "tv": {
     "version": "0.9.2",
