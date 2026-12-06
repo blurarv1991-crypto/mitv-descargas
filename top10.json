@@ -1,0 +1,1300 @@
+{
+ "formato": 1,
+ "generado": "2026-12-06T06:30:53Z",
+ "listas": [
+  {
+   "id": "co_movie",
+   "titulo": "Top 10 películas en Colombia",
+   "tipo": "movie",
+   "fuente": "Netflix Top 10 Colombia, semana que termina 2026-11-29 (+ reservas de las 3 anteriores)",
+   "semana": "2026-11-29",
+   "items": [
+    {
+     "puesto": 1,
+     "id": "tt44112113",
+     "tipo": "movie",
+     "nombre": "Pacifico",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Pacífico"
+    },
+    {
+     "puesto": 2,
+     "id": "tt14413964",
+     "tipo": "movie",
+     "nombre": "Steps",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Steps"
+    },
+    {
+     "puesto": 3,
+     "id": "tt37267166",
+     "tipo": "movie",
+     "nombre": "The Hunchback, Soul of Paris",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Hunchback, Soul of Paris"
+    },
+    {
+     "puesto": 4,
+     "id": "tt6611324",
+     "tipo": "movie",
+     "nombre": "Guarding Stars",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Guarding Stars"
+    },
+    {
+     "puesto": 5,
+     "id": "tt7510222",
+     "tipo": "movie",
+     "nombre": "Despicable Me 4",
+     "anio": "2024",
+     "generos": [],
+     "netflix": "Despicable Me 4"
+    },
+    {
+     "puesto": 7,
+     "id": "tt4996328",
+     "tipo": "movie",
+     "nombre": "Ordinary Angels",
+     "anio": "2024",
+     "generos": [],
+     "netflix": "Ordinary Angels"
+    },
+    {
+     "puesto": 8,
+     "id": "tt36413910",
+     "tipo": "movie",
+     "nombre": "The Mosquito Bowl",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Mosquito Bowl"
+    },
+    {
+     "puesto": 9,
+     "id": "tt50173433",
+     "tipo": "movie",
+     "nombre": "Tarot",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Tarot"
+    },
+    {
+     "puesto": 22,
+     "id": "tt39370926",
+     "tipo": "movie",
+     "nombre": "Never Surrender",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Never Surrender",
+     "reserva": "2026-11-22"
+    },
+    {
+     "puesto": 23,
+     "id": "tt38213251",
+     "tipo": "movie",
+     "nombre": "Heartland",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Heartland",
+     "reserva": "2026-11-22"
+    },
+    {
+     "puesto": 26,
+     "id": "tt39313557",
+     "tipo": "movie",
+     "nombre": "The Christmas Switch",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Christmas Switch",
+     "reserva": "2026-11-22"
+    },
+    {
+     "puesto": 27,
+     "id": "tt21255308",
+     "tipo": "movie",
+     "nombre": "A Royal in Paradise",
+     "anio": "2023",
+     "generos": [],
+     "netflix": "A Royal in Paradise",
+     "reserva": "2026-11-22"
+    },
+    {
+     "puesto": 29,
+     "id": "tt34956443",
+     "tipo": "movie",
+     "nombre": "Ne Zha 2",
+     "anio": "2025",
+     "generos": [],
+     "netflix": "Ne Zha 2",
+     "reserva": "2026-11-22"
+    },
+    {
+     "puesto": 30,
+     "id": "tt34446639",
+     "tipo": "movie",
+     "nombre": "The One",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The One",
+     "reserva": "2026-11-15"
+    },
+    {
+     "puesto": 32,
+     "id": "tt27047903",
+     "tipo": "movie",
+     "nombre": "Scream 7",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Scream 7",
+     "reserva": "2026-11-15"
+    },
+    {
+     "puesto": 34,
+     "id": "tt38515310",
+     "tipo": "movie",
+     "nombre": "A Dog's Perfect Christmas",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "A Dog's Perfect Christmas",
+     "reserva": "2026-11-15"
+    },
+    {
+     "puesto": 36,
+     "id": "tt39453578",
+     "tipo": "movie",
+     "nombre": "The Good Lawyer",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Good Lawyer",
+     "reserva": "2026-11-15"
+    },
+    {
+     "puesto": 37,
+     "id": "tt6467266",
+     "tipo": "movie",
+     "nombre": "Sing 2",
+     "anio": "2021",
+     "generos": [],
+     "netflix": "Sing 2",
+     "reserva": "2026-11-15"
+    },
+    {
+     "puesto": 38,
+     "id": "tt37458193",
+     "tipo": "movie",
+     "nombre": "My Best Friend",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "My Best Friend",
+     "reserva": "2026-11-15"
+    },
+    {
+     "puesto": 39,
+     "id": "tt11404286",
+     "tipo": "movie",
+     "nombre": "How the Grinch Stole Christmas",
+     "anio": "2019",
+     "generos": [],
+     "netflix": "How the Grinch Stole Christmas",
+     "reserva": "2026-11-15"
+    },
+    {
+     "puesto": 40,
+     "id": "tt38793125",
+     "tipo": "movie",
+     "nombre": "Collision Course",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Collision Course",
+     "reserva": "2026-11-08"
+    },
+    {
+     "puesto": 41,
+     "id": "tt9619824",
+     "tipo": "movie",
+     "nombre": "Final Destination: Bloodlines",
+     "anio": "2025",
+     "generos": [],
+     "netflix": "Final Destination: Bloodlines",
+     "reserva": "2026-11-08"
+    },
+    {
+     "puesto": 43,
+     "id": "tt34910018",
+     "tipo": "movie",
+     "nombre": "Sniper: The Last Stand",
+     "anio": "2025",
+     "generos": [],
+     "netflix": "Sniper: The Last Stand",
+     "reserva": "2026-11-08"
+    },
+    {
+     "puesto": 44,
+     "id": "tt1448754",
+     "tipo": "movie",
+     "nombre": "Thanksgiving",
+     "anio": "2023",
+     "generos": [],
+     "netflix": "Thanksgiving",
+     "reserva": "2026-11-08"
+    },
+    {
+     "puesto": 45,
+     "id": "tt3276924",
+     "tipo": "movie",
+     "nombre": "Heist",
+     "anio": "2015",
+     "generos": [],
+     "netflix": "Heist",
+     "reserva": "2026-11-08"
+    }
+   ]
+  },
+  {
+   "id": "co_series",
+   "titulo": "Top 10 series en Colombia",
+   "tipo": "series",
+   "fuente": "Netflix Top 10 Colombia, semana que termina 2026-11-29 (+ reservas de las 3 anteriores)",
+   "semana": "2026-11-29",
+   "items": [
+    {
+     "puesto": 1,
+     "id": "tt8014982",
+     "tipo": "series",
+     "nombre": "The Body",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Body"
+    },
+    {
+     "puesto": 2,
+     "id": "tt37762350",
+     "tipo": "series",
+     "nombre": "Under Siege",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Under Siege"
+    },
+    {
+     "puesto": 3,
+     "id": "tt39390491",
+     "tipo": "series",
+     "nombre": "Alicia's Law",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Alicia's Law"
+    },
+    {
+     "puesto": 4,
+     "id": "tt33004920",
+     "tipo": "series",
+     "nombre": "The Trials of Karen Read",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Trials of Karen Read"
+    },
+    {
+     "puesto": 5,
+     "id": "tt36458668",
+     "tipo": "series",
+     "nombre": "Dead-End Job",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Dead-End Job"
+    },
+    {
+     "puesto": 6,
+     "id": "tt50366235",
+     "tipo": "series",
+     "nombre": "Salish's 12 Games of Christmas",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Salish's 12 Games of Christmas"
+    },
+    {
+     "puesto": 7,
+     "id": "tt44079238",
+     "tipo": "series",
+     "nombre": "The Law of Beasts",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Law of Beasts"
+    },
+    {
+     "puesto": 8,
+     "id": "tt2531336",
+     "tipo": "series",
+     "nombre": "Lupin",
+     "anio": "2021",
+     "generos": [],
+     "netflix": "Lupin"
+    },
+    {
+     "puesto": 9,
+     "id": "tt13720112",
+     "tipo": "series",
+     "nombre": "The Empress",
+     "anio": "2022",
+     "generos": [],
+     "netflix": "The Empress"
+    },
+    {
+     "puesto": 24,
+     "id": "tt38707741",
+     "tipo": "series",
+     "nombre": "Murder in Galicia",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Murder in Galicia",
+     "reserva": "2026-11-22"
+    },
+    {
+     "puesto": 29,
+     "id": "tt37214564",
+     "tipo": "series",
+     "nombre": "ChiaroScuro",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "ChiaroScuro",
+     "reserva": "2026-11-22"
+    },
+    {
+     "puesto": 35,
+     "id": "tt43681696",
+     "tipo": "series",
+     "nombre": "Taken: Natalee Holloway",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Taken: Natalee Holloway",
+     "reserva": "2026-11-15"
+    },
+    {
+     "puesto": 37,
+     "id": "tt3281796",
+     "tipo": "series",
+     "nombre": "Power",
+     "anio": "2014",
+     "generos": [],
+     "netflix": "Power",
+     "reserva": "2026-11-15"
+    },
+    {
+     "puesto": 38,
+     "id": "tt38681812",
+     "tipo": "series",
+     "nombre": "Anaesthesia",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Anaesthesia",
+     "reserva": "2026-11-15"
+    },
+    {
+     "puesto": 39,
+     "id": "tt47596905",
+     "tipo": "series",
+     "nombre": "Doozie's Doghouse",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Doozie's Doghouse",
+     "reserva": "2026-11-15"
+    },
+    {
+     "puesto": 43,
+     "id": "tt42767924",
+     "tipo": "series",
+     "nombre": "A Couple of Lies",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "A Couple of Lies",
+     "reserva": "2026-11-08"
+    },
+    {
+     "puesto": 49,
+     "id": "tt45854934",
+     "tipo": "series",
+     "nombre": "The Gift of Deceit",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Gift of Deceit",
+     "reserva": "2026-11-08"
+    }
+   ]
+  },
+  {
+   "id": "world_movie",
+   "titulo": "Top 10 películas en el mundo",
+   "tipo": "movie",
+   "fuente": "Netflix Top 10 global (inglés + otros idiomas, por visualizaciones), semana que termina 2026-11-29",
+   "semana": "2026-11-29",
+   "items": [
+    {
+     "puesto": 1,
+     "id": "tt14413964",
+     "tipo": "movie",
+     "nombre": "Steps",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Steps"
+    },
+    {
+     "puesto": 2,
+     "id": "tt6611324",
+     "tipo": "movie",
+     "nombre": "Guarding Stars",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Guarding Stars"
+    },
+    {
+     "puesto": 3,
+     "id": "tt36413910",
+     "tipo": "movie",
+     "nombre": "The Mosquito Bowl",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Mosquito Bowl"
+    },
+    {
+     "puesto": 4,
+     "id": "tt37267166",
+     "tipo": "movie",
+     "nombre": "The Hunchback, Soul of Paris",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Hunchback, Soul of Paris"
+    },
+    {
+     "puesto": 5,
+     "id": "tt22084616",
+     "tipo": "movie",
+     "nombre": "Spider-Man: Brand New Day",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Spider-Man: Brand New Day"
+    },
+    {
+     "puesto": 7,
+     "id": "tt27050858",
+     "tipo": "movie",
+     "nombre": "Drishyam: The Conclusion",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Drishyam: The Conclusion"
+    },
+    {
+     "puesto": 8,
+     "id": "tt39201392",
+     "tipo": "movie",
+     "nombre": "All for Christmas",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "All for Christmas"
+    },
+    {
+     "puesto": 9,
+     "id": "tt47597255",
+     "tipo": "movie",
+     "nombre": "Rob Lowe: The Outsider",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Rob Lowe: The Outsider"
+    },
+    {
+     "puesto": 10,
+     "id": "tt38213251",
+     "tipo": "movie",
+     "nombre": "Heartland",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Heartland"
+    },
+    {
+     "puesto": 11,
+     "id": "tt39370926",
+     "tipo": "movie",
+     "nombre": "Never Surrender",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Never Surrender"
+    },
+    {
+     "puesto": 12,
+     "id": "tt44112113",
+     "tipo": "movie",
+     "nombre": "Pacifico",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Pacífico"
+    },
+    {
+     "puesto": 13,
+     "id": "tt39313557",
+     "tipo": "movie",
+     "nombre": "The Christmas Switch",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Christmas Switch"
+    },
+    {
+     "puesto": 14,
+     "id": "tt51547822",
+     "tipo": "movie",
+     "nombre": "Chiara Ferragni: Front Facing",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Chiara Ferragni: Front Facing"
+    },
+    {
+     "puesto": 15,
+     "id": "tt7510222",
+     "tipo": "movie",
+     "nombre": "Despicable Me 4",
+     "anio": "2024",
+     "generos": [],
+     "netflix": "Despicable Me 4"
+    },
+    {
+     "puesto": 16,
+     "id": "tt32393988",
+     "tipo": "movie",
+     "nombre": "Insidious: Out of the Further",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Insidious: Out of the Further"
+    },
+    {
+     "puesto": 17,
+     "id": "tt30768979",
+     "tipo": "movie",
+     "nombre": "Aadarsha Kutumbam House No: 47 - AK 47",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Ādarsha Kutumbam House No: 47 - AK47"
+    },
+    {
+     "puesto": 18,
+     "id": "tt36823912",
+     "tipo": "movie",
+     "nombre": "The Child",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Child"
+    },
+    {
+     "puesto": 19,
+     "id": "tt38984184",
+     "tipo": "movie",
+     "nombre": "418",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "418"
+    },
+    {
+     "puesto": 20,
+     "id": "tt38793125",
+     "tipo": "movie",
+     "nombre": "Collision Course",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Collision Course"
+    }
+   ]
+  },
+  {
+   "id": "world_series",
+   "titulo": "Top 10 series en el mundo",
+   "tipo": "series",
+   "fuente": "Netflix Top 10 global (inglés + otros idiomas, por visualizaciones), semana que termina 2026-11-29",
+   "semana": "2026-11-29",
+   "items": [
+    {
+     "puesto": 1,
+     "id": "tt33004920",
+     "tipo": "series",
+     "nombre": "The Trials of Karen Read",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Trials of Karen Read"
+    },
+    {
+     "puesto": 2,
+     "id": "tt8014982",
+     "tipo": "series",
+     "nombre": "The Body",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Body"
+    },
+    {
+     "puesto": 3,
+     "id": "tt9813792",
+     "tipo": "series",
+     "nombre": "From",
+     "anio": "2022",
+     "generos": [],
+     "netflix": "From"
+    },
+    {
+     "puesto": 4,
+     "id": "tt31038430",
+     "tipo": "series",
+     "nombre": "The Hunting Wives",
+     "anio": "2025",
+     "generos": [],
+     "netflix": "The Hunting Wives"
+    },
+    {
+     "puesto": 6,
+     "id": "tt50366235",
+     "tipo": "series",
+     "nombre": "Salish's 12 Games of Christmas",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Salish's 12 Games of Christmas"
+    },
+    {
+     "puesto": 7,
+     "id": "tt38336631",
+     "tipo": "series",
+     "nombre": "The Blue Road",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Blue Road"
+    },
+    {
+     "puesto": 8,
+     "id": "tt13158394",
+     "tipo": "series",
+     "nombre": "Danny Go!",
+     "anio": "2020",
+     "generos": [],
+     "netflix": "Danny Go!"
+    },
+    {
+     "puesto": 9,
+     "id": "tt44079238",
+     "tipo": "series",
+     "nombre": "The Law of Beasts",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "The Law of Beasts"
+    },
+    {
+     "puesto": 10,
+     "id": "tt39053780",
+     "tipo": "series",
+     "nombre": "Mark Rober's CrunchLabs",
+     "anio": "2025",
+     "generos": [],
+     "netflix": "Mark Rober's CrunchLabs"
+    },
+    {
+     "puesto": 11,
+     "id": "tt27995113",
+     "tipo": "series",
+     "nombre": "Black Doves",
+     "anio": "2024",
+     "generos": [],
+     "netflix": "Black Doves"
+    },
+    {
+     "puesto": 12,
+     "id": "tt5198454",
+     "tipo": "series",
+     "nombre": "Raw",
+     "anio": "2015",
+     "generos": [],
+     "netflix": "Raw"
+    },
+    {
+     "puesto": 13,
+     "id": "tt13720112",
+     "tipo": "series",
+     "nombre": "The Empress",
+     "anio": "2022",
+     "generos": [],
+     "netflix": "The Empress"
+    },
+    {
+     "puesto": 14,
+     "id": "tt36951910",
+     "tipo": "series",
+     "nombre": "Always on Call",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Always on Call"
+    },
+    {
+     "puesto": 15,
+     "id": "tt38681811",
+     "tipo": "series",
+     "nombre": "Toos: The Van Der Valk Kidnapping",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Toos: The Van der Valk Kidnapping"
+    },
+    {
+     "puesto": 16,
+     "id": "tt39390491",
+     "tipo": "series",
+     "nombre": "Alicia's Law",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Alicia's Law"
+    },
+    {
+     "puesto": 17,
+     "id": "tt2531336",
+     "tipo": "series",
+     "nombre": "Lupin",
+     "anio": "2021",
+     "generos": [],
+     "netflix": "Lupin"
+    },
+    {
+     "puesto": 18,
+     "id": "tt39201866",
+     "tipo": "series",
+     "nombre": "100 Days of Deception",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "100 Days of Deception"
+    },
+    {
+     "puesto": 19,
+     "id": "tt27494436",
+     "tipo": "series",
+     "nombre": "Stranded with My Mother-in-Law",
+     "anio": "2023",
+     "generos": [],
+     "netflix": "Stranded with my Mother-in-Law"
+    },
+    {
+     "puesto": 20,
+     "id": "tt38707741",
+     "tipo": "series",
+     "nombre": "Murder in Galicia",
+     "anio": "2026",
+     "generos": [],
+     "netflix": "Murder in Galicia"
+    }
+   ]
+  },
+  {
+   "id": "co_anime",
+   "titulo": "Top 10 de anime en Colombia",
+   "tipo": "anime",
+   "fuente": "Anime que entró al Top 10 de Netflix Colombia en las últimas 52 semanas (5), del más reciente al más antiguo; completado con el top mundial",
+   "semana": "2026-11-29",
+   "items": [
+    {
+     "puesto": 1,
+     "id": "kitsu:50497",
+     "tipo": "series",
+     "nombre": "Dragon Ball Super: Beerus",
+     "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50497/poster_image/24c59ad7f8a33219f53fc4d057bca645.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261206%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261206T063049Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=51a1502dd0330d18d6e004e52c6fffe74da78f40b6e4b745d8e931a749e9e0bc",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "netflix_colombia": "Dragon Ball Super: Beerus (semana 2026-10-25, puesto 5)"
+    },
+    {
+     "puesto": 2,
+     "id": "kitsu:49001",
+     "tipo": "movie",
+     "nombre": "Demon Slayer: Kimetsu no Yaiba - Infinity Castle - Part 1: Akaza Returns",
+     "poster": "https://media.kitsu.app/anime/49001/poster_image/medium-de7a8ee4a8a0da1f9ebd5860436c2e8d.jpeg",
+     "anio": "2025",
+     "generos": [
+      "Anime"
+     ],
+     "netflix_colombia": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I (semana 2026-10-04, puesto 3)"
+    },
+    {
+     "puesto": 3,
+     "id": "kitsu:49841",
+     "tipo": "series",
+     "nombre": "Devil May Cry Season 2",
+     "poster": "https://media.kitsu.app/anime/49841/poster_image/medium-8ae5e0233f9ce490ce60dbb3d62bdc84.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "netflix_colombia": "Devil May Cry (semana 2026-05-24, puesto 9)"
+    },
+    {
+     "puesto": 4,
+     "id": "kitsu:48676",
+     "tipo": "series",
+     "nombre": "BAKI-DOU: The Invincible Samurai",
+     "poster": "https://media.kitsu.app/anime/48676/poster_image/medium-c8164e6cc013cab3d2c26d4dd33f1d90.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "netflix_colombia": "BAKI-DOU: The Invincible Samurai (semana 2026-03-08, puesto 4)"
+    },
+    {
+     "puesto": 5,
+     "id": "kitsu:44207",
+     "tipo": "series",
+     "nombre": "Record of Ragnarok",
+     "poster": "https://media.kitsu.app/anime/poster_images/44207/medium.jpg",
+     "anio": "2021",
+     "generos": [
+      "Anime"
+     ],
+     "netflix_colombia": "Record of Ragnarok (semana 2025-12-21, puesto 7)"
+    },
+    {
+     "puesto": 6,
+     "id": "kitsu:12",
+     "tipo": "series",
+     "nombre": "One Piece",
+     "poster": "https://media.kitsu.app/anime/poster_images/12/medium.jpg",
+     "anio": "1999",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 2751996,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 7,
+     "id": "kitsu:210",
+     "tipo": "series",
+     "nombre": "Detective Conan",
+     "poster": "https://media.kitsu.app/anime/poster_images/210/medium.jpg",
+     "anio": "1996",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 384066,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 8,
+     "id": "kitsu:49847",
+     "tipo": "series",
+     "nombre": "Steel Ball Run: JoJo's Bizarre Adventure",
+     "poster": "https://media.kitsu.app/anime/49847/poster_image/medium-2b8c58a8ac75e30ad82ebefa74ca7c5a.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 263984,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 9,
+     "id": "kitsu:50021",
+     "tipo": "series",
+     "nombre": "The Apothecary Diaries Season 3",
+     "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50021/poster_image/86805fd5105a8da9c0d9c34e5d254992.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261206%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261206T063026Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=18ebe4976b1ce3197843d14de2cbdfdbc1244a105d2986158ba66a906177bc9d",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 244057,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 10,
+     "id": "kitsu:46917",
+     "tipo": "series",
+     "nombre": "Reincarnated as a Sword Season 2",
+     "poster": "https://media.kitsu.app/anime/46917/poster_image/medium-19094659e5a199988774cb6559fda77d.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 122197,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 11,
+     "id": "kitsu:49752",
+     "tipo": "series",
+     "nombre": "Blue Box Season 2",
+     "poster": "https://media.kitsu.app/anime/49752/poster_image/medium-79aaffbaf779659742f08be95b1a9c31.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 113151,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 12,
+     "id": "kitsu:50471",
+     "tipo": "series",
+     "nombre": "Firefly Wedding",
+     "poster": "https://media.kitsu.app/anime/50471/poster_image/medium-758398643f679d5dfa2e240831bd4aaa.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 109815,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 13,
+     "id": "kitsu:49877",
+     "tipo": "series",
+     "nombre": "Even the Student Council Has Its Holes!",
+     "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49877/poster_image/4850b0a42082f0554af1dd38bf4e7bfe.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261206%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261206T063032Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=00662e9bbb17ee40e85b00563532266d240d1a41541748c5d0a9872772e51986",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 99031,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 14,
+     "id": "kitsu:856",
+     "tipo": "series",
+     "nombre": "Shin Chan",
+     "poster": "https://media.kitsu.app/anime/poster_images/856/medium.jpg",
+     "anio": "1992",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 96208,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 15,
+     "id": "kitsu:48960",
+     "tipo": "series",
+     "nombre": "Tokyo Revengers: The Three Deities",
+     "poster": "https://media.kitsu.app/anime/48960/poster_image/medium-12b694118f2cdc944e4864030fad25e9.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 91052,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 16,
+     "id": "kitsu:50827",
+     "tipo": "series",
+     "nombre": "The Ramparts of Ice Season 2",
+     "poster": "https://media.kitsu.app/anime/50827/poster_image/medium-9702949398833d0b8dfb5692e813bbad.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 83532,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 17,
+     "id": "kitsu:51014",
+     "tipo": "series",
+     "nombre": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+     "poster": "https://media.kitsu.app/anime/51014/poster_image/medium-49702994e09d68efc4427c35cc2e0194.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 76633,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 18,
+     "id": "kitsu:46275",
+     "tipo": "series",
+     "nombre": "The Detective Is Already Dead Season 2",
+     "poster": "https://media.kitsu.app/anime/46275/poster_image/medium-2f83aa9590f03e3af68886b3c4fe7dc2.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 69490,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 19,
+     "id": "kitsu:50520",
+     "tipo": "series",
+     "nombre": "I'm a Witch Who's Crush Requested a Love Potion",
+     "poster": "https://media.kitsu.app/anime/50520/poster_image/medium-320a169ffd0364561686eea194fb478c.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 69087,
+     "relleno": "mundo"
+    },
+    {
+     "puesto": 20,
+     "id": "kitsu:48397",
+     "tipo": "series",
+     "nombre": "A Returner's Magic Should Be Special Season 2",
+     "poster": "https://media.kitsu.app/anime/48397/poster_image/medium-0cbfc13b22520f404d39d1692dce0828.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 65295,
+     "relleno": "mundo"
+    }
+   ]
+  },
+  {
+   "id": "world_anime",
+   "titulo": "Top 10 de anime en el mundo",
+   "tipo": "anime",
+   "fuente": "MyAnimeList: anime en emisión con más miembros",
+   "semana": "2026-12-06",
+   "items": [
+    {
+     "puesto": 1,
+     "id": "kitsu:12",
+     "tipo": "series",
+     "nombre": "One Piece",
+     "poster": "https://media.kitsu.app/anime/poster_images/12/medium.jpg",
+     "anio": "1999",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 2751996
+    },
+    {
+     "puesto": 2,
+     "id": "kitsu:210",
+     "tipo": "series",
+     "nombre": "Detective Conan",
+     "poster": "https://media.kitsu.app/anime/poster_images/210/medium.jpg",
+     "anio": "1996",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 384066
+    },
+    {
+     "puesto": 3,
+     "id": "kitsu:49847",
+     "tipo": "series",
+     "nombre": "Steel Ball Run: JoJo's Bizarre Adventure",
+     "poster": "https://media.kitsu.app/anime/49847/poster_image/medium-2b8c58a8ac75e30ad82ebefa74ca7c5a.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 263984
+    },
+    {
+     "puesto": 4,
+     "id": "kitsu:50021",
+     "tipo": "series",
+     "nombre": "The Apothecary Diaries Season 3",
+     "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50021/poster_image/86805fd5105a8da9c0d9c34e5d254992.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261206%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261206T063026Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=18ebe4976b1ce3197843d14de2cbdfdbc1244a105d2986158ba66a906177bc9d",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 244057
+    },
+    {
+     "puesto": 5,
+     "id": "kitsu:46917",
+     "tipo": "series",
+     "nombre": "Reincarnated as a Sword Season 2",
+     "poster": "https://media.kitsu.app/anime/46917/poster_image/medium-19094659e5a199988774cb6559fda77d.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 122197
+    },
+    {
+     "puesto": 6,
+     "id": "kitsu:49752",
+     "tipo": "series",
+     "nombre": "Blue Box Season 2",
+     "poster": "https://media.kitsu.app/anime/49752/poster_image/medium-79aaffbaf779659742f08be95b1a9c31.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 113151
+    },
+    {
+     "puesto": 7,
+     "id": "kitsu:50471",
+     "tipo": "series",
+     "nombre": "Firefly Wedding",
+     "poster": "https://media.kitsu.app/anime/50471/poster_image/medium-758398643f679d5dfa2e240831bd4aaa.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 109815
+    },
+    {
+     "puesto": 8,
+     "id": "kitsu:49877",
+     "tipo": "series",
+     "nombre": "Even the Student Council Has Its Holes!",
+     "poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49877/poster_image/4850b0a42082f0554af1dd38bf4e7bfe.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261206%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261206T063032Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=00662e9bbb17ee40e85b00563532266d240d1a41541748c5d0a9872772e51986",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 99031
+    },
+    {
+     "puesto": 9,
+     "id": "kitsu:856",
+     "tipo": "series",
+     "nombre": "Shin Chan",
+     "poster": "https://media.kitsu.app/anime/poster_images/856/medium.jpg",
+     "anio": "1992",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 96208
+    },
+    {
+     "puesto": 10,
+     "id": "kitsu:48960",
+     "tipo": "series",
+     "nombre": "Tokyo Revengers: The Three Deities",
+     "poster": "https://media.kitsu.app/anime/48960/poster_image/medium-12b694118f2cdc944e4864030fad25e9.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 91052
+    },
+    {
+     "puesto": 11,
+     "id": "kitsu:50827",
+     "tipo": "series",
+     "nombre": "The Ramparts of Ice Season 2",
+     "poster": "https://media.kitsu.app/anime/50827/poster_image/medium-9702949398833d0b8dfb5692e813bbad.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 83532
+    },
+    {
+     "puesto": 12,
+     "id": "kitsu:51014",
+     "tipo": "series",
+     "nombre": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+     "poster": "https://media.kitsu.app/anime/51014/poster_image/medium-49702994e09d68efc4427c35cc2e0194.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 76633
+    },
+    {
+     "puesto": 13,
+     "id": "kitsu:46275",
+     "tipo": "series",
+     "nombre": "The Detective Is Already Dead Season 2",
+     "poster": "https://media.kitsu.app/anime/46275/poster_image/medium-2f83aa9590f03e3af68886b3c4fe7dc2.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 69490
+    },
+    {
+     "puesto": 14,
+     "id": "kitsu:50520",
+     "tipo": "series",
+     "nombre": "I'm a Witch Who's Crush Requested a Love Potion",
+     "poster": "https://media.kitsu.app/anime/50520/poster_image/medium-320a169ffd0364561686eea194fb478c.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 69087
+    },
+    {
+     "puesto": 15,
+     "id": "kitsu:48397",
+     "tipo": "series",
+     "nombre": "A Returner's Magic Should Be Special Season 2",
+     "poster": "https://media.kitsu.app/anime/48397/poster_image/medium-0cbfc13b22520f404d39d1692dce0828.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 65295
+    },
+    {
+     "puesto": 16,
+     "id": "kitsu:49437",
+     "tipo": "series",
+     "nombre": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+     "poster": "https://media.kitsu.app/anime/49437/poster_image/medium-e99b49e9abffcb318cd97db23e652373.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 63796
+    },
+    {
+     "puesto": 17,
+     "id": "kitsu:43740",
+     "tipo": "series",
+     "nombre": "Holo Graffiti",
+     "poster": "https://media.kitsu.app/anime/poster_images/43740/medium.jpg",
+     "anio": "2019",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 58838
+    },
+    {
+     "puesto": 18,
+     "id": "kitsu:49883",
+     "tipo": "series",
+     "nombre": "Aoashi 2nd Season",
+     "poster": "https://media.kitsu.app/anime/49883/poster_image/medium-5ed0865eba2fcb5365aaea86556a1c78.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 56224
+    },
+    {
+     "puesto": 19,
+     "id": "kitsu:50764",
+     "tipo": "series",
+     "nombre": "Nia Liston: The Merciless Maiden",
+     "poster": "https://media.kitsu.app/anime/50764/poster_image/medium-998f9cd96a1df56863e5baabf5991fe9.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 51454
+    },
+    {
+     "puesto": 20,
+     "id": "kitsu:50404",
+     "tipo": "series",
+     "nombre": "A Wild Last Boss Appeared! Season 2",
+     "poster": "https://media.kitsu.app/anime/50404/poster_image/medium-fc5abbe1dd5436abe8fcd4c5798c55a5.jpeg",
+     "anio": "2026",
+     "generos": [
+      "Anime"
+     ],
+     "miembros_mal": 46306
+    }
+   ]
+  }
+ ]
+}
